@@ -8,6 +8,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.ValueProps;
 using KuguDaoKe.KuguDaoKeCode.Powers;
+using MegaCrit.Sts2.Core.Models.Powers;
 
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
@@ -19,7 +20,7 @@ public sealed class StormApproaches() : KuguDaoKeCard(1, CardType.Attack, CardRa
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         decimal doubledBonus = Owner.Creature.GetPower<StrengthPower>()?.Amount ?? 0;
-        doubledBonus += Owner.Creature.GetPower<VitalityPower>()?.Amount ?? 0;
+        doubledBonus += Owner.Creature.GetPower<VigorPower>()?.Amount ?? 0;
 
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue + doubledBonus).FromCard(this, cardPlay)
             .TargetingAllOpponents(CombatState!).Execute(choiceContext);
