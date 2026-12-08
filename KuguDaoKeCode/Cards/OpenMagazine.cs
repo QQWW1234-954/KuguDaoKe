@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using System.Threading.Tasks;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
@@ -6,8 +7,6 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.Powers;
-using System.Linq;
-using MegaCrit.Sts2.Core.ValueProps;
 using KuguDaoKe.KuguDaoKeCode.Mechanics;
 
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
@@ -22,22 +21,20 @@ public sealed class OpenMagazine() : KuguDaoKeCard(0, CardType.Attack, CardRarit
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        var targets = CombatState!.HittableEnemies.ToList();
         int bullets = AmmoMagazineRegistry.Get(Owner).Count;
         decimal damage = bullets * DynamicVars["Multiplier"].BaseValue;
         await DamageCmd.Attack(damage).FromCard(this, cardPlay)
-            .TargetingAllOpponents(CombatState).Execute(choiceContext);
+            .TargetingAllOpponents(CombatState!).Execute(choiceContext);
 
-        int criticalHits = 0;
-        foreach (var enemy in targets)
+        bool triggered = false;
+        foreach (var enemy in CombatState!.HittableEnemies.ToList())
         {
             if (await CriticalHitResolver.TryTrigger(choiceContext, enemy))
-                criticalHits++;
+                triggered = true;
         }
 
-        if (criticalHits > 0)
-            await PowerCmd.Apply<DrawCardsNextTurnPower>(choiceContext, Owner.Creature,
-                criticalHits, Owner.Creature, this);
+        if (triggered)
+            await PowerCmd.Apply<DrawCardsNextTurnPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
     }
 
     protected override void OnUpgrade() => DynamicVars["Multiplier"].UpgradeValueBy(1m);
