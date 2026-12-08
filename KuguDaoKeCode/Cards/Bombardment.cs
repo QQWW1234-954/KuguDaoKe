@@ -30,6 +30,11 @@ public sealed class Bombardment() : KuguDaoKeCard(3, CardType.Attack, CardRarity
         await DamageCmd.Attack(damage).FromCard(this, cardPlay)
             .Targeting(cardPlay.Target).Execute(choiceContext);
 
+        var fired = AmmoMagazineRegistry.Get(Owner).Fire(2);
+        decimal damage = DynamicVars.Damage.BaseValue;
+        foreach (var ammo in fired)
+            damage += AmmoEffects.FiringDamage(ammo);
+
         bool critical = await CriticalHitResolver.TryTrigger(choiceContext, cardPlay.Target);
         if (!critical)
         {
