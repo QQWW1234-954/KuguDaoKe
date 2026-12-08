@@ -15,17 +15,14 @@ public sealed class StormApproaches() : KuguDaoKeCard(1, CardType.Attack, CardRa
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(8m, ValueProp.Move),
-        new PowerVar<StrengthPower>(2m)
+        new DamageVar(8m, ValueProp.Move)
     ];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        await DamageCmd.Attack(DynamicVars.Damage.BaseValue).FromCard(this, cardPlay)
+        decimal strength = Owner.Creature.GetPower<StrengthPower>()?.Amount ?? 0m;
+        await DamageCmd.Attack(DynamicVars.Damage.BaseValue + strength).FromCard(this, cardPlay)
             .TargetingAllOpponents(CombatState!).Execute(choiceContext);
-
-        await PowerCmd.Apply<StrengthPower>(choiceContext, Owner.Creature,
-            DynamicVars["Strength"].BaseValue, Owner.Creature, this);
     }
 
     protected override void OnUpgrade() => DynamicVars.Damage.UpgradeValueBy(2m);
