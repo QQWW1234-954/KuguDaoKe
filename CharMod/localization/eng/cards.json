@@ -80,5 +80,7 @@
   "KUGUDAOKE-SPARK.title": "Spark",
   "KUGUDAOKE-SPARK.description": "Lose all Agility and Vigor. For each Agility lost, gain {BlockPerAgility} Block. For each Vigor lost, deal {DamagePerVigor} damage.",
   "KUGUDAOKE-DRUNKEN_FIST.title": "Drunken Fist",
-  "KUGUDAOKE-DRUNKEN_FIST.description": "Deal {Damage} damage. For each Drunk card in your deck, this card deals {DrunkBonus} additional damage."
+  "KUGUDAOKE-DRUNKEN_FIST.description": "Deal {Damage} damage. For each Drunk card in your deck, this card deals {DrunkBonus} additional damage.",
+  "KUGUDAOKE-LIFE_ON_THE_LINE.title": "Life on the Line",
+  "KUGUDAOKE-LIFE_ON_THE_LINE.description": "Deal {Damage} damage. Each time you load or fire a bullet this turn, this card costs 1 less."
 }
