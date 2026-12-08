@@ -22,6 +22,14 @@ jobs:
         with:
           dotnet-version: '9.0.x'
 
+      - name: Install Godot 4.5.1 Mono
+        shell: bash
+        run: |
+          wget -q https://github.com/godotengine/godot/releases/download/4.5.1-stable/Godot_v4.5.1-stable_mono_linux_x86_64.zip -O /tmp/godot.zip
+          unzip -q /tmp/godot.zip -d /tmp/godot
+          chmod +x /tmp/godot/Godot_v4.5.1-stable_mono_linux_x86_64/Godot_v4.5.1-stable_mono_linux.x86_64
+          echo "/tmp/godot/Godot_v4.5.1-stable_mono_linux_x86_64" >> "$GITHUB_PATH"
+
       - name: Restore dependencies
         run: dotnet restore CharMod.csproj
 
@@ -34,6 +42,8 @@ jobs:
           mkdir -p dist/KuguDaoKe
           cp .godot/mono/temp/bin/Release/KuguDaoKe.dll dist/KuguDaoKe/
           cp CharMod.json dist/KuguDaoKe/
+          Godot_v4.5.1-stable_mono_linux.x86_64 --headless --path . --export-pack "Windows Desktop" dist/KuguDaoKe/KuguDaoKe.pck
+          test -s dist/KuguDaoKe/KuguDaoKe.pck
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
