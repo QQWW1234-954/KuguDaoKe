@@ -19,7 +19,7 @@ public abstract class DrunkStatusCard() : KuguDaoKeCard(-1, CardType.Status, Car
         return dealer == Owner.Creature && cardSource?.Owner == Owner ? 1m : 0m;
     }
 
-    public override async Task OnTurnEndInHand(PlayerChoiceContext choiceContext)
+    protected override async Task OnTurnEndInHand(PlayerChoiceContext choiceContext)
     {
         await PowerCmd.Apply<VulnerablePower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
     }
