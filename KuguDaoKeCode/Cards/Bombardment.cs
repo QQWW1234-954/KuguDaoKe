@@ -35,11 +35,11 @@ public sealed class Bombardment() : KuguDaoKeCard(3, CardType.Attack, CardRarity
         {
             var agility = Owner.Creature.GetPower<AgilityPower>();
             if (agility is not null && agility.Amount > 0)
-                await PowerCmd.ModifyAmount(agility, -System.Math.Min(6, agility.Amount), Owner.Creature, this, false);
+                await PowerCmd.ModifyAmount(choiceContext, agility, -System.Math.Min(6, agility.Amount), Owner.Creature, this, false);
 
             var vigor = Owner.Creature.GetPower<VigorPower>();
             if (vigor is not null && vigor.Amount > 0)
-                await PowerCmd.ModifyAmount(vigor, -System.Math.Min(6, vigor.Amount), Owner.Creature, this, false);
+                await PowerCmd.ModifyAmount(choiceContext, vigor, -System.Math.Min(6, vigor.Amount), Owner.Creature, this, false);
         }
 
         foreach (var ammo in fired)
