@@ -2,5 +2,13 @@
   "KUGUDAOKE-FOCUSED_FIRE.title": "Focused Fire",
   "KUGUDAOKE-FOCUSED_FIRE.description": "Deal {Damage} damage and apply {Vulnerable} Vulnerable.",
   "KUGUDAOKE-RELOAD.title": "Reload",
-  "KUGUDAOKE-RELOAD.description": "Load {Ammo} Metal Bullet. Return this card to your hand."
+  "KUGUDAOKE-RELOAD.description": "Load {Ammo} Metal Bullet. Return this card to your hand.",
+  "KUGUDAOKE-PRELOAD_METAL.title": "Prepare Metal",
+  "KUGUDAOKE-PRELOAD_METAL.description": "Load 2 Metal Bullets. Exhaust.",
+  "KUGUDAOKE-PRELOAD_FIRE.title": "Prepare Incendiary",
+  "KUGUDAOKE-PRELOAD_FIRE.description": "Load 2 Fire Bullets. Exhaust.",
+  "KUGUDAOKE-PRELOAD_ICE.title": "Prepare Frost",
+  "KUGUDAOKE-PRELOAD_ICE.description": "Load 2 Ice Bullets. Exhaust.",
+  "KUGUDAOKE-PRELOAD_PIERCING.title": "Prepare Piercing",
+  "KUGUDAOKE-PRELOAD_PIERCING.description": "Load 2 Piercing Bullets. Exhaust."
 }

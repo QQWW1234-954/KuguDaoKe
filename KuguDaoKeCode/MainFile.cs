@@ -1,7 +1,10 @@
 using System.Reflection;
+using BaseLib.Abstracts;
 using Godot;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Modding;
+using MegaCrit.Sts2.Core.Models;
+using KuguDaoKe.KuguDaoKeCode.Powers;
 
 namespace KuguDaoKe;
 
@@ -18,5 +21,6 @@ public partial class MainFile : Node
         var assembly = Assembly.GetExecutingAssembly();
         var harmony = new Harmony(ModId);
         harmony.PatchAll(assembly);
+        ModelDb.Inject(typeof(BulletStrengthPower));
     }
 }

@@ -2,5 +2,13 @@
   "KUGUDAOKE-FOCUSED_FIRE.title": "火力集中",
   "KUGUDAOKE-FOCUSED_FIRE.description": "击发 {Damage} 点伤害并施加 {Vulnerable} 层易损。",
   "KUGUDAOKE-RELOAD.title": "再装填",
-  "KUGUDAOKE-RELOAD.description": "装填 {Ammo:plural:一颗|# 颗}金属弹。将此牌返回你的手牌。"
+  "KUGUDAOKE-RELOAD.description": "装填 {Ammo:plural:一颗|# 颗}金属弹。将此牌返回你的手牌。",
+  "KUGUDAOKE-PRELOAD_METAL.title": "预备金属弹",
+  "KUGUDAOKE-PRELOAD_METAL.description": "装填 2 颗金属弹。消耗。",
+  "KUGUDAOKE-PRELOAD_FIRE.title": "预备燃烧弹",
+  "KUGUDAOKE-PRELOAD_FIRE.description": "装填 2 颗燃烧弹。消耗。",
+  "KUGUDAOKE-PRELOAD_ICE.title": "预备冰霜弹",
+  "KUGUDAOKE-PRELOAD_ICE.description": "装填 2 颗冰霜弹。消耗。",
+  "KUGUDAOKE-PRELOAD_PIERCING.title": "预备穿甲弹",
+  "KUGUDAOKE-PRELOAD_PIERCING.description": "装填 2 颗穿甲弹。消耗。"
 }
