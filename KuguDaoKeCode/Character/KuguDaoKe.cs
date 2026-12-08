@@ -13,7 +13,7 @@ public class KuguDaoKe : PlaceholderCharacterModel
     public static readonly Color CharacterColor = new("8b2635");
 
     public override Color NameColor => CharacterColor;
-    public override CharacterGender Gender => CharacterGender.Male;
+    public override CharacterGender Gender => CharacterGender.Neutral;
     public override int StartingHp => 75;
 
     // 临时测试牌组。后续替换为角色卡文档中的 4 打击、4 防御、火力集中、再装填。
