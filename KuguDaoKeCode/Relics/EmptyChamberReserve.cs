@@ -2,6 +2,7 @@ using System.Threading.Tasks;
 using BaseLib.Abstracts;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Players;
+using MegaCrit.Sts2.Core.Entities.Relics;
 using KuguDaoKe.KuguDaoKeCode.Character;
 using KuguDaoKe.KuguDaoKeCode.Mechanics;
 
