@@ -5,6 +5,10 @@ using BaseLib.Abstracts;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
+using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Combat;
+using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using KuguDaoKe.KuguDaoKeCode.Cards;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.CardPools;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
@@ -66,6 +70,30 @@ public sealed class CowboyRevolver : CustomRelicModel
     {
         AmmoMagazineRegistry.StartCombat(Owner);
         return Task.CompletedTask;
+    }
+
+
+    public override Task BeforeSideTurnStart(PlayerChoiceContext choiceContext, CombatSide side, CombatState combatState)
+    {
+        if (side == CombatSide.Player)
+            AmmoMagazineRegistry.Get(Owner).ResetTurnCounters();
+
+        return Task.CompletedTask;
+    }
+
+    public override bool TryModifyEnergyCostInCombat(CardModel card, decimal originalCost, out decimal modifiedCost)
+    {
+        modifiedCost = originalCost;
+        if (card is not LifeOnTheLine)
+            return false;
+
+        var magazine = AmmoMagazineRegistry.Get(Owner);
+        int reductions = magazine.LoadedThisTurn + magazine.FiredThisTurn;
+        if (reductions <= 0)
+            return false;
+
+        modifiedCost = System.Math.Max(0m, originalCost - reductions);
+        return true;
     }
 
     public override bool TryModifyRewards(Player player, List<Reward> rewards, AbstractRoom room)
