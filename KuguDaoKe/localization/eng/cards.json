@@ -68,5 +68,9 @@
   "KUGUDAOKE-INTOXICATION.title": "Intoxication",
   "KUGUDAOKE-INTOXICATION.description": "Deal {Damage} damage. Shuffle all non-Attack cards in your hand into your draw pile. For every 2 cards shuffled, add 1 Drunk to your hand.",
   "KUGUDAOKE-MUDDY_DRUNK.title": "Muddy Drunk",
-  "KUGUDAOKE-MUDDY_DRUNK.description": "Gain {Block} Block. Add 1 Drunk to your draw pile and 1 Drunk to your discard pile."
+  "KUGUDAOKE-MUDDY_DRUNK.description": "Gain {Block} Block. Add 1 Drunk to your draw pile and 1 Drunk to your discard pile.",
+  "KUGUDAOKE-BORROW_WINE.title": "Borrowed Comfort",
+  "KUGUDAOKE-BORROW_WINE.description": "Exhaust all Drunk cards in your hand. For each exhausted, add a random Reserve Ammo card to your hand. Exhaust. Generated cards are upgraded when this card is upgraded.",
+  "KUGUDAOKE-ARSENAL.title": "Arsenal",
+  "KUGUDAOKE-ARSENAL.description": "Gain {Strength} Strength. Load 2 Fire Bullets, 2 Ice Bullets, and 2 Piercing Bullets. Exhaust."
 }
