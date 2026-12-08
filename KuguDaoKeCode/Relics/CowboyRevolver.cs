@@ -18,7 +18,7 @@ using KuguDaoKe.KuguDaoKeCode.Mechanics;
 namespace KuguDaoKe.KuguDaoKeCode.Relics;
 
 [Pool(typeof(Character.KuguDaoKeRelicPool))]
-public sealed class CowboyRevolver : CustomRelicModel
+public class CowboyRevolver : CustomRelicModel
 {
     [SavedProperty]
     public int CardRewardSets
@@ -61,6 +61,9 @@ public sealed class CowboyRevolver : CustomRelicModel
         _displayedAmmoCount = magazine.Count;
         InvokeDisplayAmountChanged();
     }
+
+    public override RelicModel? GetUpgradeReplacement() =>
+        ModelDb.Relic<CowboyRevolverAncient>().ToMutable();
 
     public override Task BeforeCombatStart()
     {
