@@ -1,4 +1,5 @@
 using System;
+using BaseLib.Abstracts;
 using BaseLib.Utils;
 using System.Collections.Generic;
 using System.Threading.Tasks;
@@ -6,6 +7,7 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.ValueProps;
 using KuguDaoKe.KuguDaoKeCode.Mechanics;
@@ -13,13 +15,15 @@ using KuguDaoKe.KuguDaoKeCode.Mechanics;
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class FocusedFire() : KuguDaoKeCard(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy)
+public sealed class FocusedFire() : KuguDaoKeCard(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy), ITranscendenceCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DamageVar(8m, ValueProp.Move),
         new PowerVar<VulnerablePower>(1m)
     ];
+
+    public CardModel GetTranscendenceTransformedCard() => ModelDb.Card<AncientFocusedFire>();
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
