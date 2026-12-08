@@ -1,2 +1,16 @@
 {
+  "KUGUDAOKE-KUGU_DAO_KE.title": "枯骨镖客",
+  "KUGUDAOKE-KUGU_DAO_KE.titleObject": "枯骨镖客",
+  "KUGUDAOKE-KUGU_DAO_KE.description": "被债务押上赌桌的狂徒，困于弹仓与扳机的抉择中。",
+  "KUGUDAOKE-KUGU_DAO_KE.pronounObject": "他",
+  "KUGUDAOKE-KUGU_DAO_KE.possessiveAdjective": "他的",
+  "KUGUDAOKE-KUGU_DAO_KE.pronounPossessive": "他的",
+  "KUGUDAOKE-KUGU_DAO_KE.pronounSubject": "他",
+  "KUGUDAOKE-KUGU_DAO_KE.goldMonologue": "债务就是债务。即便走到尽头，也得有人偿还。",
+  "KUGUDAOKE-KUGU_DAO_KE.eventDeathPrevention": "还不行。还有一笔债没收回来。",
+  "KUGUDAOKE-KUGU_DAO_KE.aromaPrinciple": "火药、旧皮革，以及一份迟迟未兑现的承诺。",
+  "KUGUDAOKE-KUGU_DAO_KE.cardsModifierTitle": "弹仓里的变数",
+  "KUGUDAOKE-KUGU_DAO_KE.cardsModifierDescription": "每一发子弹，都留着另一种可能。",
+  "KUGUDAOKE-KUGU_DAO_KE.banter.alive.endTurnPing": "盯紧弹仓。",
+  "KUGUDAOKE-KUGU_DAO_KE.banter.dead.endTurnPing": "弹仓已经空了。"
 }
