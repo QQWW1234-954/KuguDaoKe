@@ -4,6 +4,7 @@ using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Relics;
+using MegaCrit.Sts2.Core.Models.RelicPools;
 using KuguDaoKe.KuguDaoKeCode.Cards;
 using KuguDaoKe.KuguDaoKeCode.Relics;
 
@@ -38,6 +39,7 @@ public class KuguDaoKe : PlaceholderCharacterModel
     ];
 
     public override CardPoolModel CardPool => ModelDb.CardPool<KuguDaoKeCardPool>();
-    public override RelicPoolModel RelicPool => ModelDb.RelicPool<KuguDaoKeRelicPool>();
+    // Temporary fallback: the custom relic pool is still being populated. Reuse Ironclad's pool so Neow and relic rewards are not empty.
+    public override RelicPoolModel RelicPool => ModelDb.RelicPool<IroncladRelicPool>();
     public override PotionPoolModel PotionPool => ModelDb.PotionPool<KuguDaoKePotionPool>();
 }
