@@ -14,5 +14,7 @@
   "KUGUDAOKE-KUGU_DAO_KE_STRIKE.title": "打击",
   "KUGUDAOKE-KUGU_DAO_KE_STRIKE.description": "造成 {Damage} 点伤害。",
   "KUGUDAOKE-KUGU_DAO_KE_DEFEND.title": "防御",
-  "KUGUDAOKE-KUGU_DAO_KE_DEFEND.description": "获得 {Block} 点格挡。"
+  "KUGUDAOKE-KUGU_DAO_KE_DEFEND.description": "获得 {Block} 点格挡。",
+  "KUGUDAOKE-AIM_CALIBRATION.title": "准星校准",
+  "KUGUDAOKE-AIM_CALIBRATION.description": "造成 {Damage} 点伤害。根据弹仓中子弹数量的一半（向下取整），获得等量临时力量。"
 }
