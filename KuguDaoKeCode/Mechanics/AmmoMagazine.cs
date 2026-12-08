@@ -6,7 +6,6 @@ namespace KuguDaoKe.KuguDaoKeCode.Mechanics;
 
 /// <summary>
 /// 枯骨镖客的弹仓队列规则。队首为 1 号位，也是下一颗被击发或退膛的子弹。
-/// 此类只负责弹仓数据规则，不直接调用游戏战斗 API。
 /// </summary>
 public sealed class AmmoMagazine
 {
@@ -22,23 +21,28 @@ public sealed class AmmoMagazine
     public bool IsEmpty => _slots.Count == 0;
     public bool IsFull => _slots.Count >= Capacity;
     public IReadOnlyList<AmmoType> Slots => _slots.AsReadOnly();
+    public IReadOnlyList<int> LastFiredBulletNumbers { get; private set; } = Array.Empty<int>();
+    public bool MetalBecomesMagic { get; }
 
-    public AmmoMagazine(int capacity = DefaultCapacity)
+    public AmmoMagazine(int capacity = DefaultCapacity, bool metalBecomesMagic = false)
     {
         if (capacity < 1)
             throw new ArgumentOutOfRangeException(nameof(capacity));
 
         Capacity = capacity;
+        MetalBecomesMagic = metalBecomesMagic;
     }
 
     /// <summary>
-    /// 装入一颗弹药。弹仓已满时，最早装入的弹药先退膛，新弹药进入队尾。
-    /// 返回被退膛的弹药；未发生退膛时返回 null。
+    /// 装入一颗弹药。魔弹射手会将所有新装填的金属弹转化为魔弹。
+    /// 弹仓已满时，最早装入的弹药先退膛。
     /// </summary>
     public AmmoType? Load(AmmoType ammo)
     {
-        AmmoType? ejected = null;
+        if (MetalBecomesMagic && ammo == AmmoType.Metal)
+            ammo = AmmoType.Magic;
 
+        AmmoType? ejected = null;
         if (IsFull)
         {
             ejected = _slots[0];
@@ -51,7 +55,7 @@ public sealed class AmmoMagazine
     }
 
     /// <summary>
-    /// 按击发顺序消耗弹药。弹药不足时只返回实际消耗的部分。
+    /// 按击发顺序消耗弹药，并记录每颗子弹在本场战斗中的击发序号。
     /// </summary>
     public IReadOnlyList<AmmoType> Fire(int requestedCount)
     {
@@ -60,18 +64,20 @@ public sealed class AmmoMagazine
 
         int count = Math.Min(requestedCount, _slots.Count);
         if (count == 0)
+        {
+            LastFiredBulletNumbers = Array.Empty<int>();
             return Array.Empty<AmmoType>();
+        }
 
+        int firstBulletNumber = TotalFiredThisCombat + 1;
         var fired = _slots.Take(count).ToArray();
+        LastFiredBulletNumbers = Enumerable.Range(firstBulletNumber, count).ToArray();
         _slots.RemoveRange(0, count);
         TotalFiredThisCombat += count;
         Changed?.Invoke();
         return fired;
     }
 
-    /// <summary>
-    /// 手动退膛，始终从最早装入的弹药开始。返回实际退膛的弹药。
-    /// </summary>
     public IReadOnlyList<AmmoType> Eject(int requestedCount)
     {
         if (requestedCount < 0)
@@ -87,14 +93,10 @@ public sealed class AmmoMagazine
         return ejected;
     }
 
-    /// <summary>
-    /// 将指定位置的弹药移动到队首。索引从 0 开始，对应游戏中的 1 号位。
-    /// </summary>
     public bool MoveToFront(int index)
     {
         if (index < 0 || index >= _slots.Count)
             return false;
-
         if (index == 0)
             return true;
 
@@ -105,22 +107,19 @@ public sealed class AmmoMagazine
         return true;
     }
 
-    /// <summary>
-    /// 替换指定位置的弹药。用于「稍作变化」等弹药转换效果。
-    /// </summary>
     public bool ReplaceAt(int index, AmmoType replacement)
     {
         if (index < 0 || index >= _slots.Count)
             return false;
+
+        if (MetalBecomesMagic && replacement == AmmoType.Metal)
+            replacement = AmmoType.Magic;
 
         _slots[index] = replacement;
         Changed?.Invoke();
         return true;
     }
 
-    /// <summary>
-    /// 扩充弹仓容量，不会改变现有弹药顺序。
-    /// </summary>
     public void IncreaseCapacity(int amount)
     {
         if (amount < 0)
