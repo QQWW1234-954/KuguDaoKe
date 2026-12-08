@@ -140,6 +140,19 @@ public sealed class AmmoMagazine
         FiredThisTurn = 0;
     }
 
+    /// <summary>
+    /// 重置一场战斗的数据，但保留弹仓对象本身及其 Changed 订阅者。
+    /// 这样 HUD 不会在战斗初始化时继续监听旧弹仓。
+    /// </summary>
+    public void ResetCombat()
+    {
+        _slots.Clear();
+        TotalFiredThisCombat = 0;
+        LoadedThisTurn = 0;
+        FiredThisTurn = 0;
+        Changed?.Invoke();
+    }
+
     public void Clear()
     {
         _slots.Clear();
