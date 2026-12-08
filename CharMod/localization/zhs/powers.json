@@ -1,7 +1,5 @@
 {
   "KUGUDAOKE-AGILITY_POWER.title": "灵巧",
   "KUGUDAOKE-AGILITY_POWER.description": "增加下一张牌获得的格挡点数。",
-  "KUGUDAOKE-AGILITY_POWER.smartDescription": "增加下一张牌获得的格挡点数。",
-  "KUGUDAOKE-VITALITY_POWER.title": "活力",
-  "KUGUDAOKE-VITALITY_POWER.smartDescription": "提高下一张攻击牌造成的伤害。"
+  "KUGUDAOKE-AGILITY_POWER.smartDescription": "增加下一张牌获得的格挡点数。"
 }
