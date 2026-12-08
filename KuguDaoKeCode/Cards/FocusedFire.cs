@@ -30,10 +30,11 @@ public sealed class FocusedFire : KuguDaoKeCard, ITranscendenceCard
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         ArgumentNullException.ThrowIfNull(cardPlay.Target);
-        var fired = AmmoMagazineRegistry.Get(Owner).Fire(1);
+        var magazine = AmmoMagazineRegistry.Get(Owner);
+        var fired = magazine.Fire(1);
         decimal damage = DynamicVars.Damage.BaseValue;
-        foreach (var ammo in fired)
-            damage += AmmoEffects.FiringDamage(ammo);
+        for (int i = 0; i < fired.Count; i++)
+            damage += AmmoEffects.FiringDamage(fired[i], magazine.LastFiredBulletNumbers[i]);
 
         await DamageCmd.Attack(damage).FromCard(this, cardPlay).Targeting(cardPlay.Target)
             .WithHitFx("vfx/vfx_attack_slash").Execute(choiceContext);
