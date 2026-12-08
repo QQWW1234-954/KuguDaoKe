@@ -22,5 +22,6 @@ public partial class MainFile : Node
         var harmony = new Harmony(ModId);
         harmony.PatchAll(assembly);
         ModelDb.Inject(typeof(BulletStrengthPower));
+        ModelDb.Inject(typeof(AgilityPower));
     }
 }
