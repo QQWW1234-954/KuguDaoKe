@@ -42,12 +42,11 @@ public sealed class CowboyRevolver : CustomRelicModel
         new StringVar("Magazine", "空仓")
     ];
 
-    private int _displayedAmmoCount;
     private bool _freeNextFireCard;
 
     public override RelicRarity Rarity => RelicRarity.Starter;
-    public override bool ShowCounter => true;
-    public override int DisplayAmount => _displayedAmmoCount;
+    // 弹药数量由战斗 HUD 的六格弹仓显示，不再占用遗物计数器。
+    public override bool ShowCounter => false;
 
     public void UpdateMagazineDisplay(AmmoMagazine magazine)
     {
@@ -63,8 +62,6 @@ public sealed class CowboyRevolver : CustomRelicModel
         });
         ((StringVar)DynamicVars["Magazine"]).StringValue =
             magazine.Count == 0 ? "空仓" : string.Join(" → ", names);
-        _displayedAmmoCount = magazine.Count;
-        InvokeDisplayAmountChanged();
     }
 
     public override Task BeforeCombatStart()
