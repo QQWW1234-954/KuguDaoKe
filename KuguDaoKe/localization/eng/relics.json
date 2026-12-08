@@ -8,7 +8,7 @@
   "KUGUDAOKE-EMPTY_CHAMBER_RESERVE.title": "Empty Chamber Reserve",
   "KUGUDAOKE-EMPTY_CHAMBER_RESERVE.description": "At the start of your turn, if your magazine is empty, load 1 Metal Bullet.",
   "KUGUDAOKE-EMPTY_CHAMBER_RESERVE.flavor": "An empty chamber is only the beginning of the next reload.",
-  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.title": "Unfailing Chamber",
-  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.description": "Gain 6 magazine slots. At the start of combat, load 2 Metal Bullets. Every 3 card reward sets, gain 1 additional Reserve Ammo card reward. Current magazine: {Magazine}",
-  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.flavor": "The chamber never cools, and neither does the debt."
+  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.title": "Magic Bullet Shooter",
+  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.description": "Gain 7 magazine slots. At the start of combat, load 1 Magic Bullet. Whenever you load a Metal Bullet, convert it into a Magic Bullet. Magic Bullets count as any bullet type. The ammo damage of the 7th bullet you fire each combat is doubled. Every 3 card reward sets, gain 1 additional Reserve Ammo card reward. Current magazine: {Magazine}",
+  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.flavor": "The seventh shot is when fate reveals its hand."
 }

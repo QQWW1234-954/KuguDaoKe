@@ -8,7 +8,7 @@
   "KUGUDAOKE-EMPTY_CHAMBER_RESERVE.title": "空仓补给",
   "KUGUDAOKE-EMPTY_CHAMBER_RESERVE.description": "你的回合开始时，若弹仓为空，装填 1 颗金属弹。",
   "KUGUDAOKE-EMPTY_CHAMBER_RESERVE.flavor": "空仓不是结束，只是下一轮装填的开始。",
-  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.title": "不朽枪膛",
-  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.description": "获得 6 个弹仓槽位。战斗开始时，装填 2 颗金属弹。每获得 3 套卡牌奖励时，额外获得 1 套备弹牌奖励。当前弹仓：{Magazine}",
-  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.flavor": "枪膛不曾冷却，债务亦然。"
+  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.title": "魔弹射手",
+  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.description": "获得 7 个弹仓槽位。战斗开始时，装填 1 颗魔弹。每当你装填金属弹时，将其转化为魔弹。魔弹可以被视为任何类型的子弹。你每次击发的第 7 颗子弹，弹药伤害翻倍。每获得 3 套卡牌奖励时，额外获得 1 套备弹牌奖励。当前弹仓：{Magazine}",
+  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.flavor": "第七声枪响，命运才肯揭晓。"
 }

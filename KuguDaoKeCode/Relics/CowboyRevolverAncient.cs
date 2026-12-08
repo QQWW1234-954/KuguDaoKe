@@ -1,14 +1,12 @@
-using System.Threading.Tasks;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.Models;
-using KuguDaoKe.KuguDaoKeCode.Character;
-using KuguDaoKe.KuguDaoKeCode.Mechanics;
 
 namespace KuguDaoKe.KuguDaoKeCode.Relics;
 
 /// <summary>
-/// 牛仔左轮经触碰奥罗巴斯强化后的先古版本。
+/// 魔弹射手：牛仔左轮经先古强化后的版本。
+/// 七发弹仓；开战装填一颗魔弹；金属弹装填时转化为魔弹；第七颗击发子弹的弹药伤害翻倍。
 /// </summary>
 [Pool(typeof(Character.KuguDaoKeRelicPool))]
 public sealed class CowboyRevolverAncient : CowboyRevolver
@@ -16,11 +14,4 @@ public sealed class CowboyRevolverAncient : CowboyRevolver
     public override RelicRarity Rarity => RelicRarity.Starter;
 
     public override RelicModel? GetUpgradeReplacement() => null;
-
-    public override Task BeforeCombatStart()
-    {
-        AmmoMagazineRegistry.StartCombat(Owner);
-        AmmoMagazineRegistry.Get(Owner).Load(AmmoType.Metal);
-        return Task.CompletedTask;
-    }
 }
