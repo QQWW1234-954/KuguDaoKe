@@ -19,7 +19,12 @@ public sealed class HiddenEquipment() : KuguDaoKeCard(1, CardType.Skill, CardRar
     {
         await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block.BaseValue, ValueProp.Move, cardPlay);
 
-        var ejected = AmmoMagazineRegistry.Get(Owner).Eject(1);
+        var magazine = AmmoMagazineRegistry.Get(Owner);
+        var overflow = magazine.Load(AmmoType.Metal);
+        if (overflow is { } displaced)
+            await AmmoEffects.ApplyEjection(choiceContext, this, cardPlay, displaced);
+
+        var ejected = magazine.Eject(1);
         foreach (var ammo in ejected)
             await AmmoEffects.ApplyEjection(choiceContext, this, cardPlay, ammo);
     }
