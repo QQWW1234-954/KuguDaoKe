@@ -1,7 +1,5 @@
 {
   "KUGUDAOKE-AGILITY_POWER.title": "灵巧",
   "KUGUDAOKE-AGILITY_POWER.description": "增加下一张牌获得的格挡点数。",
-  "KUGUDAOKE-AGILITY_POWER.smartDescription": "增加下一张牌获得的格挡点数。",
-  "KUGUDAOKE-DRUNK_POWER.title": "醉意",
-  "KUGUDAOKE-DRUNK_POWER.description": "手牌中每有 1 张醉酒或微醺，你造成的攻击伤害额外提高 1 点。回合结束时，获得等同于手牌中醉酒与微醺数量的易损。"
+  "KUGUDAOKE-AGILITY_POWER.smartDescription": "增加下一张牌获得的格挡点数。"
 }
