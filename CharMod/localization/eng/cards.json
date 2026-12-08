@@ -36,7 +36,7 @@
   "KUGUDAOKE-SLIGHT_CHANGE.title": "Slight Change",
   "KUGUDAOKE-SLIGHT_CHANGE.description": "Transform up to {Ammo} bullets in your magazine into other common bullets at random. If any enemy is Vulnerable, draw 1 card.",
   "KUGUDAOKE-OPEN_MAGAZINE.title": "Open Magazine",
-  "KUGUDAOKE-OPEN_MAGAZINE.description": "Deal damage to ALL enemies equal to twice the number of bullets in your magazine. Upgrade: three times.",
+  "KUGUDAOKE-OPEN_MAGAZINE.description": "Deal damage to ALL enemies equal to {Multiplier} times the number of bullets in your magazine. Critical: Draw 1 card next turn.",
   "KUGUDAOKE-FIREWORKS.title": "Fireworks",
   "KUGUDAOKE-FIREWORKS.description": "Deal {Damage} damage to ALL enemies. For each enemy with Vulnerable, play this attack one additional time.",
   "KUGUDAOKE-STORM_APPROACHES.title": "The Storm Approaches",
