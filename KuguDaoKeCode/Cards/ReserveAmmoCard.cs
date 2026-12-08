@@ -7,8 +7,8 @@ using KuguDaoKe.KuguDaoKeCode.Mechanics;
 
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
-public abstract class ReserveAmmoCard(AmmoType ammo)
-    : KuguDaoKeCard(1, CardType.Skill, CardRarity.Common, TargetType.Self)
+public abstract class ReserveAmmoCard(AmmoType ammo, CardRarity rarity = CardRarity.Common)
+    : KuguDaoKeCard(1, CardType.Skill, rarity, TargetType.Self)
 {
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
@@ -33,4 +33,4 @@ public sealed class PreloadFire() : ReserveAmmoCard(AmmoType.Fire);
 [Pool(typeof(Character.KuguDaoKeCardPool))]
 public sealed class PreloadIce() : ReserveAmmoCard(AmmoType.Ice);
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class PreloadPiercing() : ReserveAmmoCard(AmmoType.Piercing);
+public sealed class PreloadPiercing() : ReserveAmmoCard(AmmoType.Piercing, CardRarity.Rare);

@@ -29,7 +29,6 @@ public sealed class FocusedFire() : KuguDaoKeCard(1, CardType.Attack, CardRarity
         foreach (var ammo in fired)
         {
             damage += AmmoEffects.FiringDamage(ammo);
-            await AmmoEffects.BeforeFiring(choiceContext, this, cardPlay, ammo, damage);
         }
 
         await DamageCmd.Attack(damage).FromCard(this, cardPlay).Targeting(cardPlay.Target)

@@ -23,11 +23,6 @@ public static class AmmoEffects
         _ => 0
     };
 
-    public static async Task BeforeFiring(PlayerChoiceContext context, CardModel source, CardPlay play, AmmoType ammo, decimal damage)
-    {
-        // Piercing's bonus block loss is resolved after the attack damage is applied.
-    }
-
     public static async Task AfterFiring(PlayerChoiceContext context, CardModel source, CardPlay play, AmmoType ammo, decimal attackDamage)
     {
         if (ammo == AmmoType.Fire)
