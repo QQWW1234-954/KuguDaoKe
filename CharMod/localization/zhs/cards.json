@@ -80,5 +80,7 @@
   "KUGUDAOKE-SPARK.title": "火花",
   "KUGUDAOKE-SPARK.description": "失去所有灵巧与活力。每失去 1 点灵巧，获得 {BlockPerAgility} 点格挡；每失去 1 点活力，造成 {DamagePerVigor} 点伤害。",
   "KUGUDAOKE-DRUNKEN_FIST.title": "醉拳",
-  "KUGUDAOKE-DRUNKEN_FIST.description": "造成 {Damage} 点伤害。你的牌组中每有一张醉酒，此牌伤害额外增加 {DrunkBonus} 点。"
+  "KUGUDAOKE-DRUNKEN_FIST.description": "造成 {Damage} 点伤害。你的牌组中每有一张醉酒，此牌伤害额外增加 {DrunkBonus} 点。",
+  "KUGUDAOKE-LIFE_ON_THE_LINE.title": "命火一线",
+  "KUGUDAOKE-LIFE_ON_THE_LINE.description": "造成 {Damage} 点伤害。本回合每次装填或击发子弹，此牌费用减少 1 点。"
 }
