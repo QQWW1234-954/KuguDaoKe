@@ -7,12 +7,16 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization;
+using MegaCrit.Sts2.Core.HoverTips;
 
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
 public sealed class Cheater() : KuguDaoKeCard(1, CardType.Skill, CardRarity.Common, TargetType.Self)
 {
+    // 这里只添加悬浮说明，不把“保留”写入本卡 Keywords，避免错误地让老千自身获得保留效果。
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromKeyword(CardKeyword.Retain)];
+
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         var drawPile = PileType.Draw.GetPile(Owner);
