@@ -34,5 +34,17 @@
   "KUGUDAOKE-FLOWING_BULLET_DANCE.title": "Flowing Bullet Dance",
   "KUGUDAOKE-FLOWING_BULLET_DANCE.description": "Fire 1. Deal {Damage} damage to ALL enemies twice. Whenever an enemy is hit, gain {Agility} Agility.",
   "KUGUDAOKE-SLIGHT_CHANGE.title": "Slight Change",
-  "KUGUDAOKE-SLIGHT_CHANGE.description": "Transform up to {Ammo} bullets in your magazine into other common bullets at random. If any enemy is Vulnerable, draw 1 card."
+  "KUGUDAOKE-SLIGHT_CHANGE.description": "Transform up to {Ammo} bullets in your magazine into other common bullets at random. If any enemy is Vulnerable, draw 1 card.",
+  "KUGUDAOKE-OPEN_MAGAZINE.title": "Open Magazine",
+  "KUGUDAOKE-OPEN_MAGAZINE.description": "Deal damage to ALL enemies equal to twice the number of bullets in your magazine. Upgrade: three times.",
+  "KUGUDAOKE-FIREWORKS.title": "Fireworks",
+  "KUGUDAOKE-FIREWORKS.description": "Deal {Damage} damage to ALL enemies. For each enemy with Vulnerable, play this attack one additional time.",
+  "KUGUDAOKE-STORM_APPROACHES.title": "The Storm Approaches",
+  "KUGUDAOKE-STORM_APPROACHES.description": "Deal {Damage} damage to ALL enemies and gain {Strength} Strength.",
+  "KUGUDAOKE-COVER_PENETRATION.title": "Cover Penetration",
+  "KUGUDAOKE-COVER_PENETRATION.description": "Fire 1. Deal {Damage} damage. Critical: Remove all of the target's Block before dealing damage.",
+  "KUGUDAOKE-DEATH_PENETRATION.title": "Death Penetration",
+  "KUGUDAOKE-DEATH_PENETRATION.description": "Deal {Damage} damage. This attack ignores Block. If the target had Block, deal additional damage equal to half its original Block.",
+  "KUGUDAOKE-SMOKE_AND_MIRRORS.title": "Smoke and Mirrors",
+  "KUGUDAOKE-SMOKE_AND_MIRRORS.description": "Deal {Damage} damage and apply {Vulnerable} Vulnerable. Critical: Remove the target's Strength."
 }
