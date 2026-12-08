@@ -3,14 +3,18 @@
   "name": "枯骨镖客",
   "author": "QQWW1234-954",
   "description": "被债务押上赌桌的狂徒，困于弹仓与扳机的抉择中。",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "min_game_version": "0.113.1",
   "has_pck": true,
   "has_dll": true,
   "dependencies": [
     {
       "id": "BaseLib",
-      "min_version": "3.3.0"
+      "min_version": "3.4.9"
+    },
+    {
+      "id": "STS2-RitsuLib",
+      "min_version": "0.6.17"
     }
   ],
   "affects_gameplay": true
