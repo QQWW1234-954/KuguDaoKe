@@ -1,0 +1,28 @@
+using System.Threading.Tasks;
+using BaseLib.Abstracts;
+using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Entities.Creatures;
+using MegaCrit.Sts2.Core.Entities.Potions;
+using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using KuguDaoKe.KuguDaoKeCode.Character;
+using KuguDaoKe.KuguDaoKeCode.Mechanics;
+
+namespace KuguDaoKe.KuguDaoKeCode.Potions;
+
+[Pool(typeof(KuguDaoKePotionPool))]
+public sealed class IceAmmoPotion : CustomPotionModel
+{
+    public override PotionRarity Rarity => PotionRarity.Uncommon;
+    public override PotionUsage Usage => PotionUsage.CombatOnly;
+    public override TargetType TargetType => TargetType.Self;
+
+    protected override Task OnUse(PlayerChoiceContext choiceContext, Creature? target)
+    {
+        var magazine = AmmoMagazineRegistry.Get(Owner);
+        int amount = System.Math.Min(2, magazine.Capacity - magazine.Count);
+        for (int i = 0; i < amount; i++)
+            magazine.Load(AmmoType.Ice);
+
+        return Task.CompletedTask;
+    }
+}
