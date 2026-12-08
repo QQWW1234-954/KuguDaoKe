@@ -13,7 +13,7 @@ namespace KuguDaoKe.KuguDaoKeCode.Cards;
 [Pool(typeof(Character.KuguDaoKeCardPool))]
 public sealed class MuddyDrunk() : KuguDaoKeCard(2, CardType.Skill, CardRarity.Common, TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(11m)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(11m, ValueProp.Move)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
