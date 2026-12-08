@@ -72,5 +72,7 @@
   "KUGUDAOKE-BORROW_WINE.title": "Borrowed Comfort",
   "KUGUDAOKE-BORROW_WINE.description": "Exhaust all Drunk cards in your hand. For each exhausted, add a random Reserve Ammo card to your hand. Exhaust. Generated cards are upgraded when this card is upgraded.",
   "KUGUDAOKE-ARSENAL.title": "Arsenal",
-  "KUGUDAOKE-ARSENAL.description": "Gain {Strength} Strength. Load 2 Fire Bullets, 2 Ice Bullets, and 2 Piercing Bullets. Exhaust."
+  "KUGUDAOKE-ARSENAL.description": "Gain {Strength} Strength. Load 2 Fire Bullets, 2 Ice Bullets, and 2 Piercing Bullets. Exhaust.",
+  "KUGUDAOKE-OLD_TRICK.title": "Old Trick",
+  "KUGUDAOKE-OLD_TRICK.description": "Lose {AgilityLoss} Agility. Draw 1 card next turn. Return this card to your hand. Ethereal."
 }
