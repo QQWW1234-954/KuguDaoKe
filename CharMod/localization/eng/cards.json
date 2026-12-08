@@ -22,5 +22,7 @@
   "KUGUDAOKE-GUN_BUTT_SWING.title": "Gun Butt Swing",
   "KUGUDAOKE-GUN_BUTT_SWING.description": "Deal {Damage} damage. Gain {Agility} Agility.",
   "KUGUDAOKE-HIDDEN_EQUIPMENT.title": "Hidden Equipment",
-  "KUGUDAOKE-HIDDEN_EQUIPMENT.description": "Gain {Block} Block. Load 1 Metal Bullet. Eject 1."
+  "KUGUDAOKE-HIDDEN_EQUIPMENT.description": "Gain {Block} Block. Load 1 Metal Bullet. Eject 1.",
+  "KUGUDAOKE-STARTLED_BIRD.title": "Startled Bird",
+  "KUGUDAOKE-STARTLED_BIRD.description": "Deal {Damage} damage. Eject 2. For each bullet ejected, this card deals {EjectDamage} additional damage."
 }
