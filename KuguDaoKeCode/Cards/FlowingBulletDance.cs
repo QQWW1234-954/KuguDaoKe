@@ -36,7 +36,7 @@ public sealed class FlowingBulletDance() : KuguDaoKeCard(2, CardType.Attack, Car
         if (fired.Count > 0)
             await AmmoEffects.AfterFiringAll(choiceContext, this, cardPlay, fired[0], damage, targets);
 
-        int successfulHits = attack.Results.Count(result => result.TotalDamage > 0);
+        int successfulHits = attack.Results.SelectMany(hitResults => hitResults).Count(result => result.TotalDamage > 0);
         if (successfulHits > 0)
             await PowerCmd.Apply<AgilityPower>(choiceContext, Owner.Creature,
                 DynamicVars["Agility"].BaseValue * successfulHits, Owner.Creature, this);
