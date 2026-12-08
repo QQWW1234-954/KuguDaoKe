@@ -20,14 +20,14 @@ public class KuguDaoKe : PlaceholderCharacterModel
 
     public override IEnumerable<CardModel> StartingDeck =>
     [
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
+        ModelDb.Card<KuguDaoKeStrike>(),
+        ModelDb.Card<KuguDaoKeStrike>(),
+        ModelDb.Card<KuguDaoKeStrike>(),
+        ModelDb.Card<KuguDaoKeStrike>(),
+        ModelDb.Card<KuguDaoKeDefend>(),
+        ModelDb.Card<KuguDaoKeDefend>(),
+        ModelDb.Card<KuguDaoKeDefend>(),
+        ModelDb.Card<KuguDaoKeDefend>(),
         ModelDb.Card<FocusedFire>(),
         ModelDb.Card<Reload>()
     ];
