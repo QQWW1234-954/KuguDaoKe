@@ -76,5 +76,9 @@
   "KUGUDAOKE-SCORN.title": "蔑视",
   "KUGUDAOKE-SCORN.description": "施加等同于能量上限的虚弱与易损。失去 4 点灵巧与活力，升级后仅失去 2 点。消耗。",
   "KUGUDAOKE-OLD_TRICK.title": "故技重施",
-  "KUGUDAOKE-OLD_TRICK.description": "失去 {AgilityLoss} 点灵巧。在下回合抽 1 张牌，将此牌返回手牌。虚无。"
+  "KUGUDAOKE-OLD_TRICK.description": "失去 {AgilityLoss} 点灵巧。在下回合抽 1 张牌，将此牌返回手牌。虚无。",
+  "KUGUDAOKE-SPARK.title": "火花",
+  "KUGUDAOKE-SPARK.description": "失去所有灵巧与活力。每失去 1 点灵巧，获得 {BlockPerAgility} 点格挡；每失去 1 点活力，造成 {DamagePerVigor} 点伤害。",
+  "KUGUDAOKE-DRUNKEN_FIST.title": "醉拳",
+  "KUGUDAOKE-DRUNKEN_FIST.description": "造成 {Damage} 点伤害。你的牌组中每有一张醉酒，此牌伤害额外增加 {DrunkBonus} 点。"
 }

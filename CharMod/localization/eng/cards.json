@@ -76,5 +76,9 @@
   "KUGUDAOKE-OLD_TRICK.title": "Old Trick",
   "KUGUDAOKE-OLD_TRICK.description": "Lose {AgilityLoss} Agility. Draw 1 card next turn. Return this card to your hand. Ethereal.",
   "KUGUDAOKE-SCORN.title": "Scorn",
-  "KUGUDAOKE-SCORN.description": "Apply Vulnerable and Weak equal to your Max Energy. Lose 4 Agility and 4 Vigor (2 when upgraded). Exhaust."
+  "KUGUDAOKE-SCORN.description": "Apply Vulnerable and Weak equal to your Max Energy. Lose 4 Agility and 4 Vigor (2 when upgraded). Exhaust.",
+  "KUGUDAOKE-SPARK.title": "Spark",
+  "KUGUDAOKE-SPARK.description": "Lose all Agility and Vigor. For each Agility lost, gain {BlockPerAgility} Block. For each Vigor lost, deal {DamagePerVigor} damage.",
+  "KUGUDAOKE-DRUNKEN_FIST.title": "Drunken Fist",
+  "KUGUDAOKE-DRUNKEN_FIST.description": "Deal {Damage} damage. For each Drunk card in your deck, this card deals {DrunkBonus} additional damage."
 }

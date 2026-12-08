@@ -78,5 +78,9 @@
   "KUGUDAOKE-SCORN.title": "Scorn",
   "KUGUDAOKE-SCORN.description": "Apply Weak and Vulnerable to ALL enemies equal to your Max Energy. Lose 4 Agility and Vigor. Upgrade: lose only 2.",
   "KUGUDAOKE-OUTLAW.title": "Outlaw",
-  "KUGUDAOKE-OUTLAW.description": "Gain {Block} Block. Whenever you play a card this turn, gain {PerCardBlock} additional Block."
+  "KUGUDAOKE-OUTLAW.description": "Gain {Block} Block. Whenever you play a card this turn, gain {PerCardBlock} additional Block.",
+  "KUGUDAOKE-SPARK.title": "Spark",
+  "KUGUDAOKE-SPARK.description": "Lose all Agility and Vigor. For each Agility lost, gain {BlockPerAgility} Block. For each Vigor lost, deal {DamagePerVigor} damage.",
+  "KUGUDAOKE-DRUNKEN_FIST.title": "Drunken Fist",
+  "KUGUDAOKE-DRUNKEN_FIST.description": "Deal {Damage} damage. For each Drunk card in your deck, this card deals {DrunkBonus} additional damage."
 }
