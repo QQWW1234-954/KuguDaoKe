@@ -13,7 +13,7 @@ using KuguDaoKe.KuguDaoKeCode.Powers;
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class Bombardment() : KuguDaoKeCard(3, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy)
+public sealed class Bombardment() : KuguDaoKeCard(3, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(24m, ValueProp.Move)];
 
@@ -30,25 +30,20 @@ public sealed class Bombardment() : KuguDaoKeCard(3, CardType.Attack, CardRarity
         await DamageCmd.Attack(damage).FromCard(this, cardPlay)
             .Targeting(cardPlay.Target).Execute(choiceContext);
 
-        var fired = AmmoMagazineRegistry.Get(Owner).Fire(2);
-        decimal damage = DynamicVars.Damage.BaseValue;
-        foreach (var ammo in fired)
-            damage += AmmoEffects.FiringDamage(ammo);
-
-        bool critical = await CriticalHitResolver.TryTrigger(choiceContext, cardPlay.Target);
-        if (!critical)
-        {
-            var agility = Owner.Creature.GetPower<AgilityPower>();
-            if (agility is not null && agility.Amount > 0)
-                await PowerCmd.ModifyAmount(choiceContext, agility, -System.Math.Min(6, agility.Amount), Owner.Creature, this, false);
-
-            var vigor = Owner.Creature.GetPower<VigorPower>();
-            if (vigor is not null && vigor.Amount > 0)
-                await PowerCmd.ModifyAmount(choiceContext, vigor, -System.Math.Min(6, vigor.Amount), Owner.Creature, this, false);
-        }
-
         foreach (var ammo in fired)
             await AmmoEffects.AfterFiring(choiceContext, this, cardPlay, ammo, damage);
+
+        bool critical = await CriticalHitResolver.TryTrigger(choiceContext, cardPlay.Target);
+        if (critical)
+            return;
+
+        var agility = Owner.Creature.GetPower<AgilityPower>();
+        if (agility is not null && agility.Amount > 0)
+            await PowerCmd.ModifyAmount(choiceContext, agility, -System.Math.Min(6m, agility.Amount), Owner.Creature, this, false);
+
+        var vigor = Owner.Creature.GetPower<VigorPower>();
+        if (vigor is not null && vigor.Amount > 0)
+            await PowerCmd.ModifyAmount(choiceContext, vigor, -System.Math.Min(6m, vigor.Amount), Owner.Creature, this, false);
     }
 
     protected override void OnUpgrade() => DynamicVars.Damage.UpgradeValueBy(6m);
