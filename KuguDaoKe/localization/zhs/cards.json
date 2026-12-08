@@ -76,7 +76,7 @@
   "KUGUDAOKE-SCORN.title": "蔑视",
   "KUGUDAOKE-SCORN.description": "对所有敌人施加等同于能量上限的虚弱与易损。失去 4 点灵巧与活力。升级后仅失去 2 点。",
   "KUGUDAOKE-OUTLAW.title": "亡命之徒",
-  "KUGUDAOKE-OUTLAW.description": "获得 {Block} 点格挡。本回合每当你打出一张牌，额外获得 {PerCardBlock} 点格挡。"
+  "KUGUDAOKE-OUTLAW.description": "获得 {Block} 点格挡。本回合每当你打出一张牌，额外获得 {PerCardBlock} 点格挡。",
   "KUGUDAOKE-OLD_TRICK.title": "故技重施",
   "KUGUDAOKE-OLD_TRICK.description": "失去 {AgilityLoss} 点灵巧。在下回合抽 1 张牌，将此牌返回手牌。虚无。"
 }
