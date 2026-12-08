@@ -3,6 +3,8 @@ using System.Text.RegularExpressions;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
+using MegaCrit.Sts2.Core.HoverTips;
+using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Models;
 using STS2RitsuLib.Keywords;
 using KuguDaoKe.KuguDaoKeCode.Cards;
@@ -86,6 +88,22 @@ internal static class CardDescriptionHighlightPatch
             .Where(KuguDaoKeKeywordRegistry.KeywordIds.ContainsKey)
             .Select(term => KuguDaoKeKeywordRegistry.KeywordIds[term].GetModCardKeyword())
             .Distinct();
+    }
+
+    internal static IEnumerable<IHoverTip> GetExtraHoverTips(CardModel card)
+    {
+        if (!BoldTerms.TryGetValue(card.GetType().Name, out var terms))
+            return [];
+
+        var tips = new List<IHoverTip>();
+        if (terms.Contains("易损"))
+            tips.Add(HoverTipFactory.FromPower<VulnerablePower>());
+        if (terms.Contains("易伤") || terms.Contains("虚弱"))
+            tips.Add(HoverTipFactory.FromPower<WeakPower>());
+        if (terms.Contains("力量"))
+            tips.Add(HoverTipFactory.FromPower<StrengthPower>());
+
+        return tips;
     }
 
     internal static void Apply(CardModel card, ref string description)
