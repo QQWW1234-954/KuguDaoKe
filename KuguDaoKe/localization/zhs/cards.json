@@ -68,5 +68,9 @@
   "KUGUDAOKE-INTOXICATION.title": "酩酊",
   "KUGUDAOKE-INTOXICATION.description": "造成 {Damage} 点伤害。将手牌中所有非攻击牌洗入抽牌堆，每洗入 2 张牌，将 1 张醉酒加入手牌。",
   "KUGUDAOKE-MUDDY_DRUNK.title": "烂醉如泥",
-  "KUGUDAOKE-MUDDY_DRUNK.description": "获得 {Block} 点格挡。将 1 张醉酒分别加入抽牌堆与弃牌堆。"
+  "KUGUDAOKE-MUDDY_DRUNK.description": "获得 {Block} 点格挡。将 1 张醉酒分别加入抽牌堆与弃牌堆。",
+  "KUGUDAOKE-BORROW_WINE.title": "借酒消忧",
+  "KUGUDAOKE-BORROW_WINE.description": "消耗手牌中所有醉酒。每消耗一张，将一张随机备弹牌加入手牌。消耗。升级后生成的备弹牌已升级。",
+  "KUGUDAOKE-ARSENAL.title": "军火库",
+  "KUGUDAOKE-ARSENAL.description": "获得 {Strength} 层力量。装填 2 颗燃烧弹、2 颗冰霜弹和 2 颗穿甲弹。消耗。"
 }
