@@ -1,4 +1,5 @@
 using System.Threading.Tasks;
+using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -25,7 +26,11 @@ public abstract class ReserveAmmoCard(AmmoType ammo)
     protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);
 }
 
+[Pool(typeof(Character.KuguDaoKeCardPool))]
 public sealed class PreloadMetal() : ReserveAmmoCard(AmmoType.Metal);
+[Pool(typeof(Character.KuguDaoKeCardPool))]
 public sealed class PreloadFire() : ReserveAmmoCard(AmmoType.Fire);
+[Pool(typeof(Character.KuguDaoKeCardPool))]
 public sealed class PreloadIce() : ReserveAmmoCard(AmmoType.Ice);
+[Pool(typeof(Character.KuguDaoKeCardPool))]
 public sealed class PreloadPiercing() : ReserveAmmoCard(AmmoType.Piercing);
