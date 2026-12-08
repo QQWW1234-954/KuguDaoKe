@@ -38,7 +38,7 @@ public sealed class FocusedFire() : KuguDaoKeCard(1, CardType.Attack, CardRarity
         await PowerCmd.Apply<VulnerablePower>(choiceContext, cardPlay.Target,
             DynamicVars["Vulnerable"].BaseValue, Owner.Creature, this);
         foreach (var ammo in fired)
-            await AmmoEffects.AfterFiring(choiceContext, this, cardPlay, ammo);
+            await AmmoEffects.AfterFiring(choiceContext, this, cardPlay, ammo, damage);
     }
 
     protected override void OnUpgrade()
