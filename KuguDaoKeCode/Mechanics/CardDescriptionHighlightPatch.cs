@@ -52,15 +52,15 @@ internal static class CardDescriptionHighlightPatch
         ["ReadyAndWaiting"] = ["命中要害", "金属弹", "击发", "装填"],
         ["Spark"] = ["格挡", "灵巧", "活力"],
         ["LifeOnTheLine"] = ["击发", "装填"],
-        ["OldTrick"] = ["抽牌堆", "消耗", "手牌"],
+        ["OldTrick"] = ["抽牌堆", "虚无", "手牌"],
         ["FireWalking"] = ["灵巧", "活力"],
         ["BorrowWine"] = ["备弹牌", "消耗", "醉酒", "手牌"],
         ["Arsenal"] = ["力量", "装弹", "装填", "燃烧弹", "冰霜弹", "穿甲弹", "消耗"],
         ["CoverPenetration"] = ["命中要害", "击发", "格挡"],
         ["DeathPenetration"] = ["格挡"],
         ["WildDance"] = ["退膛", "子弹", "灵巧", "弹仓"],
-        ["Drunk"] = ["不能被打出", "临时易损", "微醺", "手牌", "醉酒"],
-        ["Tipsy"] = ["不能被打出", "临时易损", "微醺", "手牌", "醉酒"]
+        ["Drunk"] = ["不能被打出", "醉酒", "临时易损"],
+        ["Tipsy"] = ["不能被打出", "手牌", "微醺", "醉酒"]
     };
 
     private static MethodBase TargetMethod()
