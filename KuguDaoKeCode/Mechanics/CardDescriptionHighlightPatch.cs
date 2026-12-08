@@ -77,15 +77,15 @@ internal static class CardDescriptionHighlightPatch
         Apply(__instance, ref __result);
     }
 
-    internal static void AddKeywordsForCard(CardModel card)
+    internal static IEnumerable<CardKeyword> GetCanonicalKeywords(CardModel card)
     {
         if (!BoldTerms.TryGetValue(card.GetType().Name, out var terms))
-            return;
+            return [];
 
-        foreach (string term in terms)
-            if (KuguDaoKeKeywordRegistry.KeywordIds.TryGetValue(term, out string? keywordId) &&
-                !card.HasModKeyword(keywordId))
-                card.AddModKeyword(keywordId);
+        return terms
+            .Where(KuguDaoKeKeywordRegistry.KeywordIds.ContainsKey)
+            .Select(term => KuguDaoKeKeywordRegistry.KeywordIds[term].GetModCardKeyword())
+            .Distinct();
     }
 
     internal static void Apply(CardModel card, ref string description)
