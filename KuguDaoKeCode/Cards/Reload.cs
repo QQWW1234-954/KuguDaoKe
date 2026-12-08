@@ -16,7 +16,7 @@ public sealed class Reload() : KuguDaoKeCard(1, CardType.Skill, CardRarity.Basic
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         var magazine = AmmoMagazineRegistry.Get(Owner);
-        int amount = DynamicVars["Ammo"].BaseValue.IntValue;
+        int amount = (int)DynamicVars["Ammo"].BaseValue;
         for (int i = 0; i < amount; i++)
         {
             var ejected = magazine.Load(AmmoType.Metal);
