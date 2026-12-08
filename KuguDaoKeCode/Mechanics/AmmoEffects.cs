@@ -2,7 +2,9 @@ using System.Linq;
 using System.Threading.Tasks;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.ValueProps;
@@ -51,9 +53,12 @@ public static class AmmoEffects
                 break;
             case AmmoType.Ice:
                 await CreatureCmd.GainBlock(source.Owner.Creature, 4m, ValueProp.Unpowered, play);
-                var enemy = source.CombatState.GetOpponentsOf(source.Owner.Creature).FirstOrDefault(c => c.IsAlive);
-                if (enemy != null)
+                var enemies = source.CombatState.GetOpponentsOf(source.Owner.Creature).Where(c => c.IsAlive).ToList();
+                if (enemies.Count > 0)
+                {
+                    var enemy = source.Owner.RunState.Rng.CombatTargets.NextItem<Creature>(enemies);
                     await PowerCmd.Apply<WeakPower>(context, enemy, 1m, source.Owner.Creature, source);
+                }
                 break;
             case AmmoType.Piercing:
                 await CreatureCmd.GainBlock(source.Owner.Creature, 4m, ValueProp.Unpowered, play);
