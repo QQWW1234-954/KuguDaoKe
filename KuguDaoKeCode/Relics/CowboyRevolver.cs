@@ -43,6 +43,7 @@ public sealed class CowboyRevolver : CustomRelicModel
     ];
 
     private int _displayedAmmoCount;
+    private bool _freeNextFireCard;
 
     public override RelicRarity Rarity => RelicRarity.Starter;
     public override bool ShowCounter => true;
@@ -68,6 +69,7 @@ public sealed class CowboyRevolver : CustomRelicModel
 
     public override Task BeforeCombatStart()
     {
+        _freeNextFireCard = false;
         AmmoMagazineRegistry.StartCombat(Owner);
         return Task.CompletedTask;
     }
@@ -84,6 +86,12 @@ public sealed class CowboyRevolver : CustomRelicModel
     public override bool TryModifyEnergyCostInCombat(CardModel card, decimal originalCost, out decimal modifiedCost)
     {
         modifiedCost = originalCost;
+        if (_freeNextFireCard && card is IFireCard)
+        {
+            modifiedCost = 0m;
+            return true;
+        }
+
         if (card is not LifeOnTheLine)
             return false;
 
@@ -94,6 +102,24 @@ public sealed class CowboyRevolver : CustomRelicModel
 
         modifiedCost = System.Math.Max(0m, originalCost - reductions);
         return true;
+    }
+
+
+    public void GrantFreeNextFireCard()
+    {
+        AssertMutable();
+        _freeNextFireCard = true;
+    }
+
+    public override Task AfterCardPlayed(PlayerChoiceContext choiceContext, CardPlay cardPlay)
+    {
+        if (_freeNextFireCard && cardPlay.Card is IFireCard && cardPlay.Card is not ReadyAndWaiting)
+        {
+            AssertMutable();
+            _freeNextFireCard = false;
+        }
+
+        return Task.CompletedTask;
     }
 
     public override bool TryModifyRewards(Player player, List<Reward> rewards, AbstractRoom room)
