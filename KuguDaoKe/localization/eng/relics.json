@@ -7,5 +7,8 @@
   "KUGUDAOKE-BRASS_CATCHER.flavor": "Every casing is worth something, if you know how to collect it.",
   "KUGUDAOKE-EMPTY_CHAMBER_RESERVE.title": "Empty Chamber Reserve",
   "KUGUDAOKE-EMPTY_CHAMBER_RESERVE.description": "At the start of your turn, if your magazine is empty, load 1 Metal Bullet.",
-  "KUGUDAOKE-EMPTY_CHAMBER_RESERVE.flavor": "An empty chamber is only the beginning of the next reload."
+  "KUGUDAOKE-EMPTY_CHAMBER_RESERVE.flavor": "An empty chamber is only the beginning of the next reload.",
+  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.title": "Unfailing Chamber",
+  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.description": "Gain 6 magazine slots. At the start of combat, load 2 Metal Bullets. Every 3 card reward sets, gain 1 additional Reserve Ammo card reward. Current magazine: {Magazine}",
+  "KUGUDAOKE-COWBOY_REVOLVER_ANCIENT.flavor": "The chamber never cools, and neither does the debt."
 }
