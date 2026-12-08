@@ -12,6 +12,7 @@ using MegaCrit.Sts2.Core.Rewards;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.Runs;
 using MegaCrit.Sts2.Core.Saves.Runs;
+using MegaCrit.Sts2.Core.Helpers;
 using KuguDaoKe.KuguDaoKeCode.Character;
 using KuguDaoKe.KuguDaoKeCode.Mechanics;
 
@@ -20,6 +21,8 @@ namespace KuguDaoKe.KuguDaoKeCode.Relics;
 [Pool(typeof(Character.KuguDaoKeRelicPool))]
 public class CowboyRevolver : CustomRelicModel
 {
+    public CowboyRevolver() : base(false) { }
+
     [SavedProperty]
     public int CardRewardSets
     {
@@ -43,6 +46,9 @@ public class CowboyRevolver : CustomRelicModel
     public override RelicRarity Rarity => RelicRarity.Starter;
     public override bool ShowCounter => true;
     public override int DisplayAmount => _displayedAmmoCount;
+    public override string PackedIconPath => ImageHelper.GetImagePath("powers/missing_power.png");
+    protected override string PackedIconOutlinePath => ImageHelper.GetImagePath("powers/missing_power.png");
+    protected override string BigIconPath => ImageHelper.GetImagePath("powers/missing_power.png");
 
     public void UpdateMagazineDisplay(AmmoMagazine magazine)
     {
