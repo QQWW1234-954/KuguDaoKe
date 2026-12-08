@@ -31,7 +31,7 @@ public sealed class BulletRain() : KuguDaoKeCard(2, CardType.Attack, CardRarity.
         foreach (var ammo in ejected)
         {
             await AmmoEffects.ApplyEjection(choiceContext, this, cardPlay, ammo);
-            if (ammo == AmmoType.Metal)
+            if (AmmoEffects.IsAmmo(ammo, AmmoType.Metal))
             {
                 await DamageCmd.Attack(DynamicVars["MetalBonus"].BaseValue).FromCard(this, cardPlay)
                     .Targeting(cardPlay.Target).Execute(choiceContext);
