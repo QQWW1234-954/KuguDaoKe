@@ -22,7 +22,7 @@ public abstract class ReserveAmmoCard(AmmoType ammo)
         }
     }
 
-    protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1m);
+    protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);
 }
 
 public sealed class PreloadMetal() : ReserveAmmoCard(AmmoType.Metal);
