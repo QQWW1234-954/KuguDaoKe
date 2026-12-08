@@ -7,6 +7,7 @@ using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.CardPools;
+using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Rewards;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.Runs;
@@ -32,7 +33,34 @@ public sealed class CowboyRevolver : CustomRelicModel
 
     private int _cardRewardSets;
 
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+    [
+        new StringVar("Magazine", "空仓")
+    ];
+
+    private int _displayedAmmoCount;
+
     public override RelicRarity Rarity => RelicRarity.Starter;
+    public override bool ShowCounter => true;
+    public override int DisplayAmount => _displayedAmmoCount;
+
+    public void UpdateMagazineDisplay(AmmoMagazine magazine)
+    {
+        var names = magazine.Slots.Select(ammo => ammo switch
+        {
+            AmmoType.Metal => "金属",
+            AmmoType.Fire => "燃烧",
+            AmmoType.Ice => "冰霜",
+            AmmoType.Piercing => "穿甲",
+            AmmoType.Shotgun => "霰弹",
+            AmmoType.Magic => "魔弹",
+            _ => "未知"
+        });
+        ((StringVar)DynamicVars["Magazine"]).StringValue =
+            magazine.Count == 0 ? "空仓" : string.Join(" → ", names);
+        _displayedAmmoCount = magazine.Count;
+        InvokeDisplayAmountChanged();
+    }
 
     public override Task BeforeCombatStart()
     {

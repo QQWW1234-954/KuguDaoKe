@@ -14,6 +14,8 @@ public sealed class AmmoMagazine
 
     private readonly List<AmmoType> _slots = [];
 
+    public event Action? Changed;
+
     public int Capacity { get; private set; }
     public int Count => _slots.Count;
     public bool IsEmpty => _slots.Count == 0;
@@ -43,6 +45,7 @@ public sealed class AmmoMagazine
         }
 
         _slots.Add(ammo);
+        Changed?.Invoke();
         return ejected;
     }
 
@@ -60,6 +63,7 @@ public sealed class AmmoMagazine
 
         var fired = _slots.Take(count).ToArray();
         _slots.RemoveRange(0, count);
+        Changed?.Invoke();
         return fired;
     }
 
@@ -77,6 +81,7 @@ public sealed class AmmoMagazine
 
         var ejected = _slots.Take(count).ToArray();
         _slots.RemoveRange(0, count);
+        Changed?.Invoke();
         return ejected;
     }
 
@@ -94,6 +99,7 @@ public sealed class AmmoMagazine
         AmmoType ammo = _slots[index];
         _slots.RemoveAt(index);
         _slots.Insert(0, ammo);
+        Changed?.Invoke();
         return true;
     }
 
@@ -106,6 +112,7 @@ public sealed class AmmoMagazine
             return false;
 
         _slots[index] = replacement;
+        Changed?.Invoke();
         return true;
     }
 
@@ -118,9 +125,14 @@ public sealed class AmmoMagazine
             throw new ArgumentOutOfRangeException(nameof(amount));
 
         Capacity = checked(Capacity + amount);
+        Changed?.Invoke();
     }
 
-    public void Clear() => _slots.Clear();
+    public void Clear()
+    {
+        _slots.Clear();
+        Changed?.Invoke();
+    }
 }
 
 public enum AmmoType
