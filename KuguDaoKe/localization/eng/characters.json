@@ -1,0 +1,16 @@
+{
+  "KUGUDAOKE-KUGU_DAO_KE.title": "Bone Gunslinger",
+  "KUGUDAOKE-KUGU_DAO_KE.titleObject": "the Bone Gunslinger",
+  "KUGUDAOKE-KUGU_DAO_KE.description": "A reckless drifter, driven by debt and bound to the choices of a loaded chamber.",
+  "KUGUDAOKE-KUGU_DAO_KE.pronounObject": "them",
+  "KUGUDAOKE-KUGU_DAO_KE.possessiveAdjective": "their",
+  "KUGUDAOKE-KUGU_DAO_KE.pronounPossessive": "theirs",
+  "KUGUDAOKE-KUGU_DAO_KE.pronounSubject": "they",
+  "KUGUDAOKE-KUGU_DAO_KE.goldMonologue": "A debt is a debt. Even at the end of the road.",
+  "KUGUDAOKE-KUGU_DAO_KE.eventDeathPrevention": "Not yet. There is still a debt to collect.",
+  "KUGUDAOKE-KUGU_DAO_KE.aromaPrinciple": "Gunpowder, old leather, and a promise left unpaid.",
+  "KUGUDAOKE-KUGU_DAO_KE.cardsModifierTitle": "Loaded Odds",
+  "KUGUDAOKE-KUGU_DAO_KE.cardsModifierDescription": "A chamber always holds another possibility.",
+  "KUGUDAOKE-KUGU_DAO_KE.banter.alive.endTurnPing": "Keep your eyes on the cylinder.",
+  "KUGUDAOKE-KUGU_DAO_KE.banter.dead.endTurnPing": "The chamber is empty."
+}
