@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using BaseLib.Utils;
 using System.Threading.Tasks;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -9,6 +10,7 @@ using KuguDaoKe.KuguDaoKeCode.Mechanics;
 
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
+[Pool(typeof(Character.KuguDaoKeCardPool))]
 public sealed class Reload() : KuguDaoKeCard(1, CardType.Skill, CardRarity.Basic, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("Ammo", 1m)];
