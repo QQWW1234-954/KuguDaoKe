@@ -19,8 +19,9 @@ public partial class AmmoMagazineHud : Control
         _magazine = magazine ?? throw new ArgumentNullException(nameof(magazine));
         Name = "KuguDaoKeMagazineHud";
         MouseFilter = MouseFilterEnum.Ignore;
-        // Container parents size child Controls from their minimum size; without this the HUD can collapse to 0×0.
+        // EnergyCounterContainer is a plain Control, so assign both its minimum and actual size explicitly.
         CustomMinimumSize = new Vector2(DefaultCapacity * 27f + (DefaultCapacity - 1) * 4f, 27f);
+        Size = CustomMinimumSize;
     }
 
     public override void _Ready()
@@ -88,6 +89,7 @@ public partial class AmmoMagazineHud : Control
 
         _row.CustomMinimumSize = new Vector2(capacity * 27f + Math.Max(0, capacity - 1) * 4f, 27f);
         CustomMinimumSize = _row.CustomMinimumSize;
+        Size = CustomMinimumSize;
     }
 
     private void RebuildSlots(int capacity)
