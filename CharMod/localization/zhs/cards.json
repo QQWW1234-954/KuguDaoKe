@@ -54,5 +54,9 @@
   "KUGUDAOKE-BOMBARDMENT.title": "轰击",
   "KUGUDAOKE-BOMBARDMENT.description": "击发●●。造成 {Damage} 点伤害，自身失去 6 点灵巧与活力。命中要害：不再失去灵巧与活力。",
   "KUGUDAOKE-DESERT_MARCH.title": "荒漠行军",
-  "KUGUDAOKE-DESERT_MARCH.description": "对所有敌人造成 {Damage} 点伤害。本场战斗中每击发一颗子弹，此牌伤害额外提高 {PerShotBonus} 点。"
+  "KUGUDAOKE-DESERT_MARCH.description": "对所有敌人造成 {Damage} 点伤害。本场战斗中每击发一颗子弹，此牌伤害额外提高 {PerShotBonus} 点。",
+  "KUGUDAOKE-DRUNK.title": "醉酒",
+  "KUGUDAOKE-DRUNK.description": "不能被打出。你手牌中每有 1 张醉酒或微醺，你本回合造成的伤害额外提高 1 点。回合结束时，每有 1 张醉酒或微醺，获得 1 层易损。",
+  "KUGUDAOKE-TIPSY.title": "微醺",
+  "KUGUDAOKE-TIPSY.description": "不能被打出。你手牌中每有 1 张醉酒或微醺，你本回合造成的伤害额外提高 1 点。此牌也被视为醉酒。"
 }
