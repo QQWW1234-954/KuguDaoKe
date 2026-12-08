@@ -20,7 +20,7 @@ public partial class AmmoMagazineHud : Control
         Name = "KuguDaoKeMagazineHud";
         MouseFilter = MouseFilterEnum.Ignore;
         // EnergyCounterContainer is a plain Control, so assign both its minimum and actual size explicitly.
-        CustomMinimumSize = new Vector2(DefaultCapacity * 27f + (DefaultCapacity - 1) * 4f, 27f);
+        CustomMinimumSize = new Vector2(AmmoMagazine.DefaultCapacity * 27f + (AmmoMagazine.DefaultCapacity - 1) * 4f, 27f);
         Size = CustomMinimumSize;
     }
 
