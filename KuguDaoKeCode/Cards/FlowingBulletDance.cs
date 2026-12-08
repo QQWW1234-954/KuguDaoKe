@@ -13,7 +13,7 @@ using KuguDaoKe.KuguDaoKeCode.Powers;
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class FlowingBulletDance() : KuguDaoKeCard(2, CardType.Attack, CardRarity.Common, TargetType.AllEnemies)
+public sealed class FlowingBulletDance() : KuguDaoKeCard(2, CardType.Attack, CardRarity.Common, TargetType.AllEnemies), IFireCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
