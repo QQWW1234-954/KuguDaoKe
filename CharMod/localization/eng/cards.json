@@ -32,5 +32,7 @@
   "KUGUDAOKE-INTIMIDATION.title": "Intimidation",
   "KUGUDAOKE-INTIMIDATION.description": "Deal {Damage} damage to ALL enemies. If an enemy does not intend to attack, apply {Weak} Weak and {Vulnerable} Vulnerable to it.",
   "KUGUDAOKE-FLOWING_BULLET_DANCE.title": "Flowing Bullet Dance",
-  "KUGUDAOKE-FLOWING_BULLET_DANCE.description": "Fire 1. Deal {Damage} damage to ALL enemies twice. Whenever an enemy is hit, gain {Agility} Agility."
+  "KUGUDAOKE-FLOWING_BULLET_DANCE.description": "Fire 1. Deal {Damage} damage to ALL enemies twice. Whenever an enemy is hit, gain {Agility} Agility.",
+  "KUGUDAOKE-SLIGHT_CHANGE.title": "Slight Change",
+  "KUGUDAOKE-SLIGHT_CHANGE.description": "Transform up to {Ammo} bullets in your magazine into other common bullets at random. If any enemy is Vulnerable, draw 1 card."
 }

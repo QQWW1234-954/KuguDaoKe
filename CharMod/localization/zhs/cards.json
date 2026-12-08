@@ -32,5 +32,7 @@
   "KUGUDAOKE-INTIMIDATION.title": "恐吓",
   "KUGUDAOKE-INTIMIDATION.description": "对所有敌人造成 {Damage} 点伤害。若敌人的意图不是攻击，则对其施加 {Weak} 层虚弱与 {Vulnerable} 层易损。",
   "KUGUDAOKE-FLOWING_BULLET_DANCE.title": "流光弹舞",
-  "KUGUDAOKE-FLOWING_BULLET_DANCE.description": "击发●。对所有敌人造成 {Damage} 点伤害两次。每当有敌人因此受到伤害时，获得 {Agility} 点灵巧。"
+  "KUGUDAOKE-FLOWING_BULLET_DANCE.description": "击发●。对所有敌人造成 {Damage} 点伤害两次。每当有敌人因此受到伤害时，获得 {Agility} 点灵巧。",
+  "KUGUDAOKE-SLIGHT_CHANGE.title": "稍作变化",
+  "KUGUDAOKE-SLIGHT_CHANGE.description": "将弹仓中最多 {Ammo} 颗子弹随机变化为其他常规子弹。若场上有敌人拥有易损，抽 1 张牌。"
 }
