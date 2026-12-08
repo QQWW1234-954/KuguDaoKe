@@ -18,6 +18,7 @@ public sealed class AmmoMagazine
 
     public int Capacity { get; private set; }
     public int Count => _slots.Count;
+    public int TotalFiredThisCombat { get; private set; }
     public bool IsEmpty => _slots.Count == 0;
     public bool IsFull => _slots.Count >= Capacity;
     public IReadOnlyList<AmmoType> Slots => _slots.AsReadOnly();
@@ -63,6 +64,7 @@ public sealed class AmmoMagazine
 
         var fired = _slots.Take(count).ToArray();
         _slots.RemoveRange(0, count);
+        TotalFiredThisCombat += count;
         Changed?.Invoke();
         return fired;
     }

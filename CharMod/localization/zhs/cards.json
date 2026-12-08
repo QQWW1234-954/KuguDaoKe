@@ -52,5 +52,7 @@
   "KUGUDAOKE-FIRE_WALKING.title": "踏火而行",
   "KUGUDAOKE-FIRE_WALKING.description": "获得 {Vitality} 点活力，将所有灵巧转换为活力。",
   "KUGUDAOKE-BOMBARDMENT.title": "轰击",
-  "KUGUDAOKE-BOMBARDMENT.description": "击发●●。造成 {Damage} 点伤害，自身失去 6 点灵巧与活力。命中要害：不再失去灵巧与活力。"
+  "KUGUDAOKE-BOMBARDMENT.description": "击发●●。造成 {Damage} 点伤害，自身失去 6 点灵巧与活力。命中要害：不再失去灵巧与活力。",
+  "KUGUDAOKE-DESERT_MARCH.title": "荒漠行军",
+  "KUGUDAOKE-DESERT_MARCH.description": "对所有敌人造成 {Damage} 点伤害。本场战斗中每击发一颗子弹，此牌伤害额外提高 {PerShotBonus} 点。"
 }

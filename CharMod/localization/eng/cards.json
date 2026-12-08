@@ -52,5 +52,7 @@
   "KUGUDAOKE-FIRE_WALKING.title": "Walking Through Fire",
   "KUGUDAOKE-FIRE_WALKING.description": "Gain {Vitality} Vitality. Convert all Agility into Vitality.",
   "KUGUDAOKE-BOMBARDMENT.title": "Bombardment",
-  "KUGUDAOKE-BOMBARDMENT.description": "Fire 2. Deal {Damage} damage. Lose 6 Agility and 6 Vigor. Critical: Do not lose Agility or Vigor."
+  "KUGUDAOKE-BOMBARDMENT.description": "Fire 2. Deal {Damage} damage. Lose 6 Agility and 6 Vigor. Critical: Do not lose Agility or Vigor.",
+  "KUGUDAOKE-DESERT_MARCH.title": "Desert March",
+  "KUGUDAOKE-DESERT_MARCH.description": "Deal {Damage} damage to ALL enemies. For each bullet fired this combat, this card deals {PerShotBonus} additional damage."
 }
