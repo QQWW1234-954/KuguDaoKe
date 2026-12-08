@@ -15,16 +15,25 @@ namespace KuguDaoKe.KuguDaoKeCode.Mechanics;
 
 public static class AmmoEffects
 {
-    public static int FiringDamage(AmmoType ammo) => ammo switch
+    public static int FiringDamage(AmmoType ammo, int bulletNumber = 0)
     {
-        AmmoType.Metal => 3,
-        AmmoType.Fire => 4,
-        AmmoType.Ice => 2,
-        AmmoType.Piercing => 3,
-        AmmoType.Shotgun => 5,
-        AmmoType.Magic => 4,
-        _ => 0
-    };
+        int damage = ammo switch
+        {
+            AmmoType.Metal => 3,
+            AmmoType.Fire => 4,
+            AmmoType.Ice => 2,
+            AmmoType.Piercing => 3,
+            AmmoType.Shotgun => 5,
+            AmmoType.Magic => 4,
+            _ => 0
+        };
+
+        return bulletNumber > 0 && bulletNumber % 7 == 0 ? damage * 2 : damage;
+    }
+
+    /// <summary>魔弹可在卡牌检查特定弹种时视为对应弹种。</summary>
+    public static bool IsAmmo(AmmoType actual, AmmoType requested) =>
+        actual == requested || actual == AmmoType.Magic;
 
     public static async Task AfterFiring(PlayerChoiceContext context, CardModel source, CardPlay play, AmmoType ammo, decimal attackDamage)
     {
@@ -39,7 +48,6 @@ public static class AmmoEffects
         else if (ammo == AmmoType.Piercing)
             await CreatureCmd.LoseBlock(context, target, attackDamage, source.Owner.Creature);
     }
-
 
     public static async Task AfterFiringAll(PlayerChoiceContext context, CardModel source, CardPlay play, AmmoType ammo, decimal attackDamage, IEnumerable<Creature> targets)
     {
