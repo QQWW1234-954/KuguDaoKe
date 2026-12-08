@@ -147,6 +147,7 @@ public sealed class AmmoMagazine
     public void ResetCombat()
     {
         _slots.Clear();
+        Capacity = DefaultCapacity;
         TotalFiredThisCombat = 0;
         LoadedThisTurn = 0;
         FiredThisTurn = 0;
