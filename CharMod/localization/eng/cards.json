@@ -76,5 +76,5 @@
   "KUGUDAOKE-OLD_TRICK.title": "Old Trick",
   "KUGUDAOKE-OLD_TRICK.description": "Lose {AgilityLoss} Agility. Draw 1 card next turn. Return this card to your hand. Ethereal.",
   "KUGUDAOKE-SCORN.title": "Scorn",
-  "KUGUDAOKE-SCORN.description": "Apply Weak and Vulnerable to ALL enemies equal to your energy cap. Lose 4 Agility and Vigor. Upgrade: lose only 2."
+  "KUGUDAOKE-SCORN.description": "Apply Vulnerable and Weak equal to your Max Energy. Lose 4 Agility and 4 Vigor (2 when upgraded). Exhaust."
 }
