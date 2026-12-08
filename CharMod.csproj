@@ -16,7 +16,7 @@
     <PackageReference Include="lamali.StS2.RefLib" Version="0.113.0" PrivateAssets="All"/>
     <PackageReference Include="Alchyr.Sts2.BaseLib" Version="*" PrivateAssets="All"/>
     <PackageReference Include="Alchyr.Sts2.ModAnalyzers" Version="*"/>
-    <AdditionalFiles Include="CharMod/localization/**/*.json"/>
+    <AdditionalFiles Include="KuguDaoKe/localization/**/*.json"/>
   </ItemGroup>
 
   <ItemGroup>
