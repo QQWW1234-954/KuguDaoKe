@@ -11,8 +11,10 @@ using KuguDaoKe.KuguDaoKeCode.Mechanics;
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class Reload() : KuguDaoKeCard(1, CardType.Skill, CardRarity.Basic, TargetType.Self)
+public sealed class Reload : KuguDaoKeCard
 {
+    public Reload() : base(1, CardType.Skill, CardRarity.Basic, TargetType.Self, autoAdd: false) { }
+
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("Ammo", 1m)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
