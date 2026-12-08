@@ -19,7 +19,7 @@ public abstract class DrunkStatusCard() : KuguDaoKeCard(-1, CardType.Status, Car
 }
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class Drunk() : DrunkStatusCard;
+public sealed class Drunk() : DrunkStatusCard { }
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class Tipsy() : DrunkStatusCard;
+public sealed class Tipsy() : DrunkStatusCard { }
