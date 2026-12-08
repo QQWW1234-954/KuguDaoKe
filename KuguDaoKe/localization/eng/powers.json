@@ -3,5 +3,6 @@
   "KUGUDAOKE-AGILITY_POWER.description": "Increase the Block gained from your next card.",
   "KUGUDAOKE-AGILITY_POWER.smartDescription": "Increase the Block gained from your next card.",
   "KUGUDAOKE-OUTLAW_POWER.title": "Outlaw",
-  "KUGUDAOKE-OUTLAW_POWER.description": "Whenever you play a card this turn, gain {Amount} Block."
+  "KUGUDAOKE-OUTLAW_POWER.description": "Whenever you play a card this turn, gain {Amount} Block.",
+  "KUGUDAOKE-OUTLAW_POWER.smartDescription": "Whenever you play a card this turn, gain {Amount} Block."
 }
