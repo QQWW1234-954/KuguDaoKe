@@ -82,5 +82,8 @@
   "KUGUDAOKE-SPARK.title": "火花",
   "KUGUDAOKE-SPARK.description": "失去所有灵巧与活力。每失去 1 点灵巧，获得 {BlockPerAgility} 点格挡；每失去 1 点活力，造成 {DamagePerVigor} 点伤害。",
   "KUGUDAOKE-DRUNKEN_FIST.title": "醉拳",
-  "KUGUDAOKE-DRUNKEN_FIST.description": "造成 {Damage} 点伤害。你的牌组中每有一张醉酒，此牌伤害额外增加 {DrunkBonus} 点。"
+  "KUGUDAOKE-DRUNKEN_FIST.description": "造成 {Damage} 点伤害。你的牌组中每有一张醉酒，此牌伤害额外增加 {DrunkBonus} 点。",
+  "KUGUDAOKE-CHEATER.title": "千术",
+  "KUGUDAOKE-CHEATER.description": "从抽牌堆选择 1 张牌加入手牌。若该牌没有保留，则赋予保留；若已有保留，则其下次打出时费用减少 1。",
+  "KUGUDAOKE-CHEATER.selectionScreenPrompt": "选择一张牌加入手牌并赋予保留。"
 }
