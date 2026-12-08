@@ -37,7 +37,7 @@ public sealed class Cheater() : KuguDaoKeCard(1, CardType.Skill, CardRarity.Comm
             selected.AddKeyword(CardKeyword.Retain);
         }
 
-        await CardPileCmd.AddToHand(selected, Owner);
+        await CardPileCmd.Add(selected, PileType.Hand, CardPilePosition.Bottom, this);
     }
 
     protected override void OnUpgrade()
