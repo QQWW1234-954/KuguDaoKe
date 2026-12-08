@@ -16,7 +16,7 @@ public sealed class MistThoughts() : KuguDaoKeCard(1, CardType.Skill, CardRarity
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         var drunk = CombatState!.CreateCard<Drunk>(Owner);
-        await CardPileCmd.AddGeneratedCardToCombat(drunk, PileType.Hand, true);
+        await CardPileCmd.AddGeneratedCardToCombat(drunk, PileType.Hand, Owner, true);
         await CardPileCmd.Draw(choiceContext, DynamicVars["Draw"].BaseValue, Owner);
     }
 
