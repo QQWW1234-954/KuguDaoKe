@@ -40,7 +40,7 @@
   "KUGUDAOKE-FIREWORKS.title": "Fireworks",
   "KUGUDAOKE-FIREWORKS.description": "Deal {Damage} damage to ALL enemies. For each enemy with Vulnerable, play this attack one additional time.",
   "KUGUDAOKE-STORM_APPROACHES.title": "The Storm Approaches",
-  "KUGUDAOKE-STORM_APPROACHES.description": "Deal {Damage} damage to ALL enemies. Your Strength bonus is doubled for this attack.",
+  "KUGUDAOKE-STORM_APPROACHES.description": "Deal {Damage} damage to ALL enemies. Double the effects of Strength and Vitality for this attack.",
   "KUGUDAOKE-COVER_PENETRATION.title": "Cover Penetration",
   "KUGUDAOKE-COVER_PENETRATION.description": "Fire 1. Deal {Damage} damage. Critical: Remove all of the target's Block before dealing damage.",
   "KUGUDAOKE-DEATH_PENETRATION.title": "Death Penetration",
@@ -48,5 +48,7 @@
   "KUGUDAOKE-HAVE_BACKUP.title": "Just in Case",
   "KUGUDAOKE-HAVE_BACKUP.description": "Eject all bullets in your magazine, then reload one of the ejected bullets. Exhaust. No longer Exhausts when upgraded.",
   "KUGUDAOKE-WILD_DANCE.title": "Wild Dance",
-  "KUGUDAOKE-WILD_DANCE.description": "Eject all bullets in your magazine. For each bullet ejected, gain 6 Agility. If at least 2 different ammo types were ejected, draw 1 card."
+  "KUGUDAOKE-WILD_DANCE.description": "Eject all bullets in your magazine. For each bullet ejected, gain 6 Agility. If at least 2 different ammo types were ejected, draw 1 card.",
+  "KUGUDAOKE-FIRE_WALKING.title": "Walking Through Fire",
+  "KUGUDAOKE-FIRE_WALKING.description": "Gain {Vitality} Vitality. Convert all Agility into Vitality."
 }

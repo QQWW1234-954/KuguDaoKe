@@ -1,5 +1,7 @@
 {
   "KUGUDAOKE-AGILITY_POWER.title": "Agility",
   "KUGUDAOKE-AGILITY_POWER.description": "Increase the Block gained from your next card.",
-  "KUGUDAOKE-AGILITY_POWER.smartDescription": "Increase the Block gained from your next card."
+  "KUGUDAOKE-AGILITY_POWER.smartDescription": "Increase the Block gained from your next card.",
+  "KUGUDAOKE-VITALITY_POWER.title": "Vitality",
+  "KUGUDAOKE-VITALITY_POWER.smartDescription": "Increase the damage dealt by your next Attack card."
 }

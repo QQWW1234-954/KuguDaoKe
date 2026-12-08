@@ -40,7 +40,7 @@
   "KUGUDAOKE-FIREWORKS.title": "火花四溅",
   "KUGUDAOKE-FIREWORKS.description": "对所有敌人造成 {Damage} 点伤害。场上每有一名拥有易损的敌人，此牌额外攻击一次。",
   "KUGUDAOKE-STORM_APPROACHES.title": "风暴来临",
-  "KUGUDAOKE-STORM_APPROACHES.description": "对所有敌人造成 {Damage} 点伤害，力量对本次攻击的加成翻倍。",
+  "KUGUDAOKE-STORM_APPROACHES.description": "对所有敌人造成 {Damage} 点伤害，活力与力量的效果在此牌上翻倍。",
   "KUGUDAOKE-COVER_PENETRATION.title": "击穿掩体",
   "KUGUDAOKE-COVER_PENETRATION.description": "击发●。造成 {Damage} 点伤害。命中要害：优先移除目标所有格挡，再造成伤害。",
   "KUGUDAOKE-DEATH_PENETRATION.title": "死亡穿透",
@@ -48,5 +48,7 @@
   "KUGUDAOKE-HAVE_BACKUP.title": "有备无患",
   "KUGUDAOKE-HAVE_BACKUP.description": "退膛弹仓中所有子弹，将其中一颗被退膛的子弹重新装填。消耗。升级后不再消耗。",
   "KUGUDAOKE-WILD_DANCE.title": "狂野之舞",
-  "KUGUDAOKE-WILD_DANCE.description": "退膛弹仓中的所有子弹。每退膛 1 颗，获得 6 点灵巧。若此次退膛的子弹中有至少 2 种不同种类，抽 1 张牌。"
+  "KUGUDAOKE-WILD_DANCE.description": "退膛弹仓中的所有子弹。每退膛 1 颗，获得 6 点灵巧。若此次退膛的子弹中有至少 2 种不同种类，抽 1 张牌。",
+  "KUGUDAOKE-FIRE_WALKING.title": "踏火而行",
+  "KUGUDAOKE-FIRE_WALKING.description": "获得 {Vitality} 点活力，将所有灵巧转换为活力。"
 }

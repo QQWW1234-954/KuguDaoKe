@@ -7,21 +7,21 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.ValueProps;
+using KuguDaoKe.KuguDaoKeCode.Powers;
 
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class StormApproaches() : KuguDaoKeCard(1, CardType.Attack, CardRarity.Uncommon, TargetType.AllEnemies)
+public sealed class StormApproaches() : KuguDaoKeCard(1, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars =>
-    [
-        new DamageVar(8m, ValueProp.Move)
-    ];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8m, ValueProp.Move)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        decimal strength = Owner.Creature.GetPower<StrengthPower>()?.Amount ?? 0m;
-        await DamageCmd.Attack(DynamicVars.Damage.BaseValue + strength).FromCard(this, cardPlay)
+        decimal doubledBonus = Owner.Creature.GetPower<StrengthPower>()?.Amount ?? 0;
+        doubledBonus += Owner.Creature.GetPower<VitalityPower>()?.Amount ?? 0;
+
+        await DamageCmd.Attack(DynamicVars.Damage.BaseValue + doubledBonus).FromCard(this, cardPlay)
             .TargetingAllOpponents(CombatState!).Execute(choiceContext);
     }
 
