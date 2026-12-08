@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using STS2RitsuLib;
+using STS2RitsuLib.Keywords;
 
 namespace KuguDaoKe.KuguDaoKeCode.Mechanics;
 
@@ -52,10 +52,8 @@ public static class KuguDaoKeKeywordRegistry
 
     public static void Register()
     {
-        var pack = RitsuLibFramework.CreateContentPack(MainFile.ModId);
+        var registry = ModKeywordRegistry.For(MainFile.ModId);
         foreach (string stem in Stems)
-            pack.CardKeywordOwnedByLocNamespace(stem);
-
-        pack.Apply();
+            registry.RegisterCardKeywordOwnedByLocNamespace(stem);
     }
 }
