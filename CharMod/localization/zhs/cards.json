@@ -36,7 +36,7 @@
   "KUGUDAOKE-SLIGHT_CHANGE.title": "稍作变化",
   "KUGUDAOKE-SLIGHT_CHANGE.description": "将弹仓中最多 {Ammo} 颗子弹随机变化为其他常规子弹。若场上有敌人拥有易损，抽 1 张牌。",
   "KUGUDAOKE-OPEN_MAGAZINE.title": "开放性弹仓",
-  "KUGUDAOKE-OPEN_MAGAZINE.description": "对所有敌人造成弹仓中子弹数量的 {Multiplier} 倍伤害。命中要害：在下回合抽 1 张牌。",
+  "KUGUDAOKE-OPEN_MAGAZINE.description": "对所有敌人造成等同于弹仓中子弹数量两倍的伤害。命中要害：在下回合抽 1 张牌。升级后伤害改为三倍。",
   "KUGUDAOKE-FIREWORKS.title": "火花四溅",
   "KUGUDAOKE-FIREWORKS.description": "对所有敌人造成 {Damage} 点伤害。场上每有一名拥有易损的敌人，此牌额外攻击一次。",
   "KUGUDAOKE-STORM_APPROACHES.title": "风暴来临",
@@ -47,6 +47,6 @@
   "KUGUDAOKE-DEATH_PENETRATION.description": "造成 {Damage} 点伤害。此次攻击无视目标格挡；若目标原本拥有格挡，额外造成其格挡值一半的伤害。",
   "KUGUDAOKE-HAVE_BACKUP.title": "有备无患",
   "KUGUDAOKE-HAVE_BACKUP.description": "退膛弹仓中所有子弹，将其中一颗被退膛的子弹重新装填。消耗。升级后不再消耗。",
-  "KUGUDAOKE-SMOKE_CLOUD.title": "硝烟弥漫",
-  "KUGUDAOKE-SMOKE_CLOUD.description": "造成 {Damage} 点伤害并施加 {Vulnerable} 层易损。"
+  "KUGUDAOKE-WILD_DANCE.title": "狂野之舞",
+  "KUGUDAOKE-WILD_DANCE.description": "退膛弹仓中的所有子弹。每退膛 1 颗，获得 6 点灵巧。若此次退膛的子弹中有至少 2 种不同种类，抽 1 张牌。"
 }
