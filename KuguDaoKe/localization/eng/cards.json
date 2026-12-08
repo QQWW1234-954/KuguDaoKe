@@ -82,5 +82,8 @@
   "KUGUDAOKE-SPARK.title": "Spark",
   "KUGUDAOKE-SPARK.description": "Lose all Agility and Vigor. For each Agility lost, gain {BlockPerAgility} Block. For each Vigor lost, deal {DamagePerVigor} damage.",
   "KUGUDAOKE-DRUNKEN_FIST.title": "Drunken Fist",
-  "KUGUDAOKE-DRUNKEN_FIST.description": "Deal {Damage} damage. For each Drunk card in your deck, this card deals {DrunkBonus} additional damage."
+  "KUGUDAOKE-DRUNKEN_FIST.description": "Deal {Damage} damage. For each Drunk card in your deck, this card deals {DrunkBonus} additional damage.",
+  "KUGUDAOKE-CHEATER.title": "Cheater",
+  "KUGUDAOKE-CHEATER.description": "Choose a card from your draw pile and add it to your hand. If it does not have Retain, give it Retain. If it already has Retain, reduce its cost by 1 until played.",
+  "KUGUDAOKE-CHEATER.selectionScreenPrompt": "Choose a card to add to your hand and give it Retain."
 }
