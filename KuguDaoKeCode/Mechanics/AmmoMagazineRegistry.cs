@@ -19,8 +19,8 @@ public static class AmmoMagazineRegistry
 
     public static void StartCombat(Player player)
     {
-        Magazines.Remove(player);
         var magazine = Magazines.GetValue(player, Create);
+        magazine.ResetCombat();
         magazine.Load(AmmoType.Metal);
     }
 }
