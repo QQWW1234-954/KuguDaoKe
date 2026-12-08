@@ -2,9 +2,9 @@ name: Build KuguDaoKe Mod
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, recovery ]
   pull_request:
-    branches: [ main ]
+    branches: [ main, recovery ]
   workflow_dispatch:
 
 permissions:
