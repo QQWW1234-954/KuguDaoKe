@@ -5,6 +5,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Models;
 using STS2RitsuLib.Keywords;
+using KuguDaoKe.KuguDaoKeCode.Cards;
 
 namespace KuguDaoKe.KuguDaoKeCode.Mechanics;
 
@@ -76,19 +77,21 @@ internal static class CardDescriptionHighlightPatch
         Apply(__instance, ref __result);
     }
 
+    internal static void AddKeywordsForCard(CardModel card)
+    {
+        if (!BoldTerms.TryGetValue(card.GetType().Name, out var terms))
+            return;
+
+        foreach (string term in terms)
+            if (KuguDaoKeKeywordRegistry.KeywordIds.TryGetValue(term, out string? keywordId) &&
+                !card.HasModKeyword(keywordId))
+                card.AddModKeyword(keywordId);
+    }
+
     internal static void Apply(CardModel card, ref string description)
     {
         if (card is not KuguDaoKeCard)
             return;
-
-        foreach (var keyword in KuguDaoKeKeywordRegistry.KeywordIds)
-        {
-            if (description.Contains(keyword.Key, System.StringComparison.Ordinal) &&
-                !card.HasModKeyword(keyword.Value))
-            {
-                card.AddModKeyword(keyword.Value);
-            }
-        }
 
         if (!BoldTerms.TryGetValue(card.GetType().Name, out var terms))
             return;
