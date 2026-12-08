@@ -26,5 +26,7 @@
   "KUGUDAOKE-STARTLED_BIRD.title": "惊弓之鸟",
   "KUGUDAOKE-STARTLED_BIRD.description": "造成 {Damage} 点伤害。退膛●●。每退膛一颗子弹，此牌额外造成 {EjectDamage} 点伤害。",
   "KUGUDAOKE-ROULETTE.title": "轮盘赌",
-  "KUGUDAOKE-ROULETTE.description": "造成 {Damage} 点伤害。命中要害：额外造成 {CriticalDamage} 点伤害。"
+  "KUGUDAOKE-ROULETTE.description": "造成 {Damage} 点伤害。命中要害：额外造成 {CriticalDamage} 点伤害。",
+  "KUGUDAOKE-BULLET_RAIN.title": "弹雨倾盆",
+  "KUGUDAOKE-BULLET_RAIN.description": "造成 {Damage} 点伤害并退膛●●。每当因此触发金属弹的退膛效果，额外攻击一次，造成 {MetalBonus} 点伤害。"
 }

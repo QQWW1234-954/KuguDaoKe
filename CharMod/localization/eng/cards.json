@@ -26,5 +26,7 @@
   "KUGUDAOKE-STARTLED_BIRD.title": "Startled Bird",
   "KUGUDAOKE-STARTLED_BIRD.description": "Deal {Damage} damage. Eject 2. For each bullet ejected, this card deals {EjectDamage} additional damage.",
   "KUGUDAOKE-ROULETTE.title": "Roulette",
-  "KUGUDAOKE-ROULETTE.description": "Deal {Damage} damage. Critical: Deal {CriticalDamage} additional damage."
+  "KUGUDAOKE-ROULETTE.description": "Deal {Damage} damage. Critical: Deal {CriticalDamage} additional damage.",
+  "KUGUDAOKE-BULLET_RAIN.title": "Bullet Rain",
+  "KUGUDAOKE-BULLET_RAIN.description": "Deal {Damage} damage and Eject 2. Each time a Metal Bullet's ejection effect triggers this way, attack again for {MetalBonus} damage."
 }
