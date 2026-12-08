@@ -14,7 +14,7 @@ public sealed class Scorn() : KuguDaoKeCard(1, CardType.Skill, CardRarity.Common
 {
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        decimal amount = Owner.CombatState.MaxEnergy;
+        decimal amount = Owner.MaxEnergy;
         foreach (var enemy in CombatState!.HittableEnemies)
         {
             await PowerCmd.Apply<WeakPower>(choiceContext, enemy, amount, Owner.Creature, this);
