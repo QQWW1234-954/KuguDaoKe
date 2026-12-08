@@ -23,20 +23,23 @@ public sealed class FlowingBulletDance() : KuguDaoKeCard(2, CardType.Attack, Car
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        var targets = CombatState!.HittableEnemies.ToList();
         var fired = AmmoMagazineRegistry.Get(Owner).Fire(1);
+        decimal damage = DynamicVars.Damage.BaseValue;
         if (fired.Count > 0)
-        {
-            // The bullet is consumed here; the card's two attack volleys resolve independently.
-            await AmmoEffects.AfterFiring(choiceContext, this, cardPlay, fired[0], DynamicVars.Damage.BaseValue);
-        }
+            damage += AmmoEffects.FiringDamage(fired[0]);
 
-        int hitCount = CombatState!.HittableEnemies.Count() * 2;
-        await DamageCmd.Attack(DynamicVars.Damage.BaseValue).WithHitCount(2)
-            .FromCard(this, cardPlay).TargetingAllOpponents(CombatState).Execute(choiceContext);
+        var attack = DamageCmd.Attack(damage).WithHitCount(2)
+            .FromCard(this, cardPlay).TargetingAllOpponents(CombatState);
+        await attack.Execute(choiceContext);
 
-        if (hitCount > 0)
+        if (fired.Count > 0)
+            await AmmoEffects.AfterFiringAll(choiceContext, this, cardPlay, fired[0], damage, targets);
+
+        int successfulHits = attack.Results.Count(result => result.TotalDamage > 0);
+        if (successfulHits > 0)
             await PowerCmd.Apply<AgilityPower>(choiceContext, Owner.Creature,
-                DynamicVars["Agility"].BaseValue * hitCount, Owner.Creature, this);
+                DynamicVars["Agility"].BaseValue * successfulHits, Owner.Creature, this);
     }
 
     protected override void OnUpgrade()

@@ -39,6 +39,21 @@ public static class AmmoEffects
             await CreatureCmd.LoseBlock(context, target, attackDamage, source.Owner.Creature);
     }
 
+
+    public static async Task AfterFiringAll(PlayerChoiceContext context, CardModel source, CardPlay play, AmmoType ammo, decimal attackDamage, IEnumerable<Creature> targets)
+    {
+        if (ammo == AmmoType.Fire)
+            await PowerCmd.Apply<BulletStrengthPower>(context, source.Owner.Creature, 1m, source.Owner.Creature, source);
+
+        foreach (var target in targets.Where(target => target.IsAlive))
+        {
+            if (ammo == AmmoType.Ice)
+                await PowerCmd.Apply<WeakPower>(context, target, 1m, source.Owner.Creature, source);
+            else if (ammo == AmmoType.Piercing)
+                await CreatureCmd.LoseBlock(context, target, attackDamage, source.Owner.Creature);
+        }
+    }
+
     public static async Task ApplyEjection(PlayerChoiceContext context, CardModel source, CardPlay play, AmmoType ammo)
     {
         switch (ammo)
