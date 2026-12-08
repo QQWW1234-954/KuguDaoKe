@@ -46,5 +46,7 @@
   "KUGUDAOKE-DEATH_PENETRATION.title": "Death Penetration",
   "KUGUDAOKE-DEATH_PENETRATION.description": "Deal {Damage} damage. This attack ignores Block. If the target had Block, deal additional damage equal to half its original Block.",
   "KUGUDAOKE-SMOKE_AND_MIRRORS.title": "Smoke and Mirrors",
-  "KUGUDAOKE-SMOKE_AND_MIRRORS.description": "Deal {Damage} damage and apply {Vulnerable} Vulnerable. Critical: Remove the target's Strength."
+  "KUGUDAOKE-SMOKE_AND_MIRRORS.description": "Deal {Damage} damage and apply {Vulnerable} Vulnerable. Critical: Remove the target's Strength.",
+  "KUGUDAOKE-HAVE_BACKUP.title": "Just in Case",
+  "KUGUDAOKE-HAVE_BACKUP.description": "Eject all bullets in your magazine, then reload one of the ejected bullets. Exhaust. No longer Exhausts when upgraded."
 }
