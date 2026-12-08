@@ -96,8 +96,9 @@ internal static class CardDescriptionHighlightPatch
         if (!BoldTerms.TryGetValue(card.GetType().Name, out var terms))
             return;
 
+        string source = description;
         string[] matches = terms
-            .Where(term => !string.IsNullOrEmpty(term) && description.Contains(term, System.StringComparison.Ordinal))
+            .Where(term => !string.IsNullOrEmpty(term) && source.Contains(term, System.StringComparison.Ordinal))
             .Distinct(System.StringComparer.Ordinal)
             .OrderByDescending(term => term.Length)
             .ToArray();
