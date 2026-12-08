@@ -25,19 +25,21 @@ public static class AmmoEffects
 
     public static async Task BeforeFiring(PlayerChoiceContext context, CardModel source, CardPlay play, AmmoType ammo, decimal damage)
     {
-        if (ammo == AmmoType.Piercing && play.Target is { } target)
-            await CreatureCmd.LoseBlock(context, target, damage, source.Owner.Creature);
+        // Piercing's bonus block loss is resolved after the attack damage is applied.
     }
 
-    public static async Task AfterFiring(PlayerChoiceContext context, CardModel source, CardPlay play, AmmoType ammo)
+    public static async Task AfterFiring(PlayerChoiceContext context, CardModel source, CardPlay play, AmmoType ammo, decimal attackDamage)
     {
+        if (ammo == AmmoType.Fire)
+            await PowerCmd.Apply<BulletStrengthPower>(context, source.Owner.Creature, 1m, source.Owner.Creature, source);
+
         if (play.Target is not { } target)
             return;
 
-        if (ammo == AmmoType.Fire)
-            await PowerCmd.Apply<BulletStrengthPower>(context, source.Owner.Creature, 1m, source.Owner.Creature, source);
-        else if (ammo == AmmoType.Ice)
+        if (ammo == AmmoType.Ice)
             await PowerCmd.Apply<WeakPower>(context, target, 1m, source.Owner.Creature, source);
+        else if (ammo == AmmoType.Piercing)
+            await CreatureCmd.LoseBlock(context, target, attackDamage, source.Owner.Creature);
     }
 
     public static async Task ApplyEjection(PlayerChoiceContext context, CardModel source, CardPlay play, AmmoType ammo)
