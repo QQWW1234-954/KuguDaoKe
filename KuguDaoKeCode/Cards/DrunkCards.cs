@@ -10,7 +10,7 @@ namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 public abstract class DrunkStatusCard() : KuguDaoKeCard(-1, CardType.Status, CardRarity.Status, TargetType.None)
 {
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Unplayable];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => base.CanonicalKeywords.Append(CardKeyword.Unplayable);
 
     protected override async Task OnTurnEndInHand(PlayerChoiceContext choiceContext)
     {
