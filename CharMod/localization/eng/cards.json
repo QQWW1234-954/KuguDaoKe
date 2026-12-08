@@ -58,5 +58,7 @@
   "KUGUDAOKE-DRUNK.title": "Drunk",
   "KUGUDAOKE-DRUNK.description": "Unplayable. For each Drunk or Tipsy card in your hand, deal 1 additional damage this turn. At the end of your turn, gain 1 Vulnerable for each Drunk or Tipsy card in your hand.",
   "KUGUDAOKE-TIPSY.title": "Tipsy",
-  "KUGUDAOKE-TIPSY.description": "Unplayable. For each Drunk or Tipsy card in your hand, deal 1 additional damage this turn. This card also counts as Drunk."
+  "KUGUDAOKE-TIPSY.description": "Unplayable. For each Drunk or Tipsy card in your hand, deal 1 additional damage this turn. This card also counts as Drunk.",
+  "KUGUDAOKE-PICKPOCKET.title": "Pickpocket",
+  "KUGUDAOKE-PICKPOCKET.description": "Deal {Damage} damage and remove {Buffs} of the target's Buffs. Critical: Gain Vitality and Agility equal to the number of Buffs removed."
 }
