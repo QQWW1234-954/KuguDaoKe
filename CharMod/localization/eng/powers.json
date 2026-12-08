@@ -1,5 +1,7 @@
 {
   "KUGUDAOKE-AGILITY_POWER.title": "Agility",
   "KUGUDAOKE-AGILITY_POWER.description": "Increase the Block gained from your next card.",
-  "KUGUDAOKE-AGILITY_POWER.smartDescription": "Increase the Block gained from your next card."
+  "KUGUDAOKE-AGILITY_POWER.smartDescription": "Increase the Block gained from your next card.",
+  "KUGUDAOKE-DRUNK_POWER.title": "Intoxication",
+  "KUGUDAOKE-DRUNK_POWER.description": "For each Drunk or Tipsy card in your hand, your attacks deal 1 additional damage. At the end of your turn, gain Vulnerable equal to the number of Drunk and Tipsy cards in your hand."
 }
