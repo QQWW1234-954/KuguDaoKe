@@ -87,5 +87,7 @@
   "KUGUDAOKE-CHEATER.description": "从抽牌堆选择 1 张牌加入手牌。若该牌没有保留，则赋予保留；若已有保留，则其下次打出时费用减少 1。",
   "KUGUDAOKE-CHEATER.selectionScreenPrompt": "选择一张牌加入手牌并赋予保留。",
   "KUGUDAOKE-LIFE_ON_THE_LINE.title": "命火一线",
-  "KUGUDAOKE-LIFE_ON_THE_LINE.description": "造成 {Damage} 点伤害。本回合每次装填或击发子弹，此牌费用减少 1 点。"
+  "KUGUDAOKE-LIFE_ON_THE_LINE.description": "造成 {Damage} 点伤害。本回合每次装填或击发子弹，此牌费用减少 1 点。",
+  "KUGUDAOKE-READY_AND_WAITING.title": "蓄势待发",
+  "KUGUDAOKE-READY_AND_WAITING.description": "击发 1 颗子弹，造成 {Damage} 点伤害。下一张击发子弹的攻击牌费用变为 0。命中要害：装填 1 颗金属弹。"
 }
