@@ -26,11 +26,11 @@ public abstract class ReserveAmmoCard(AmmoType ammo, CardRarity rarity = CardRar
     protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);
 }
 
-[Pool(typeof(Character.KuguDaoKeCardPool))]
+[Pool(typeof(Character.ReserveAmmoCardPool))]
 public sealed class PreloadMetal() : ReserveAmmoCard(AmmoType.Metal);
-[Pool(typeof(Character.KuguDaoKeCardPool))]
+[Pool(typeof(Character.ReserveAmmoCardPool))]
 public sealed class PreloadFire() : ReserveAmmoCard(AmmoType.Fire);
-[Pool(typeof(Character.KuguDaoKeCardPool))]
+[Pool(typeof(Character.ReserveAmmoCardPool))]
 public sealed class PreloadIce() : ReserveAmmoCard(AmmoType.Ice);
-[Pool(typeof(Character.KuguDaoKeCardPool))]
+[Pool(typeof(Character.ReserveAmmoCardPool))]
 public sealed class PreloadPiercing() : ReserveAmmoCard(AmmoType.Piercing, CardRarity.Rare);
