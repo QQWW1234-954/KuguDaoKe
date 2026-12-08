@@ -7,6 +7,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
 using KuguDaoKe.KuguDaoKeCode.Powers;
+using KuguDaoKe.KuguDaoKeCode.Mechanics;
 
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
@@ -16,7 +17,8 @@ public sealed class GunButtSwing() : KuguDaoKeCard(1, CardType.Attack, CardRarit
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DamageVar(7m, ValueProp.Move),
-        new DynamicVar("Agility", 4m)
+        new DynamicVar("Agility", 4m),
+        new DynamicVar("CriticalAgility", 3m)
     ];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
@@ -27,8 +29,12 @@ public sealed class GunButtSwing() : KuguDaoKeCard(1, CardType.Attack, CardRarit
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue).FromCard(this, cardPlay)
             .Targeting(cardPlay.Target).Execute(choiceContext);
 
+        decimal agility = DynamicVars["Agility"].BaseValue;
+        if (await CriticalHitResolver.TryTrigger(choiceContext, cardPlay.Target))
+            agility += DynamicVars["CriticalAgility"].BaseValue;
+
         await PowerCmd.Apply<AgilityPower>(choiceContext, Owner.Creature,
-            DynamicVars["Agility"].BaseValue, Owner.Creature, this);
+            agility, Owner.Creature, this);
     }
 
     protected override void OnUpgrade()

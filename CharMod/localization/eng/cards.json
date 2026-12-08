@@ -20,9 +20,11 @@
   "KUGUDAOKE-BARRAGE.title": "Barrage",
   "KUGUDAOKE-BARRAGE.description": "Fire 2. Deal {Damage} damage twice. If fewer than 2 bullets are fired, gain 1 Energy.",
   "KUGUDAOKE-GUN_BUTT_SWING.title": "Gun Butt Swing",
-  "KUGUDAOKE-GUN_BUTT_SWING.description": "Deal {Damage} damage. Gain {Agility} Agility.",
+  "KUGUDAOKE-GUN_BUTT_SWING.description": "Deal {Damage} damage. Gain {Agility} Agility. Critical: Gain {CriticalAgility} additional Agility.",
   "KUGUDAOKE-HIDDEN_EQUIPMENT.title": "Hidden Equipment",
   "KUGUDAOKE-HIDDEN_EQUIPMENT.description": "Gain {Block} Block. Load 1 Metal Bullet. Eject 1.",
   "KUGUDAOKE-STARTLED_BIRD.title": "Startled Bird",
-  "KUGUDAOKE-STARTLED_BIRD.description": "Deal {Damage} damage. Eject 2. For each bullet ejected, this card deals {EjectDamage} additional damage."
+  "KUGUDAOKE-STARTLED_BIRD.description": "Deal {Damage} damage. Eject 2. For each bullet ejected, this card deals {EjectDamage} additional damage.",
+  "KUGUDAOKE-ROULETTE.title": "Roulette",
+  "KUGUDAOKE-ROULETTE.description": "Deal {Damage} damage. Critical: Deal {CriticalDamage} additional damage."
 }
