@@ -56,9 +56,9 @@
   "KUGUDAOKE-DESERT_MARCH.title": "Desert March",
   "KUGUDAOKE-DESERT_MARCH.description": "Deal {Damage} damage to ALL enemies. For each bullet fired this combat, this card deals {PerShotBonus} additional damage.",
   "KUGUDAOKE-DRUNK.title": "Drunk",
-  "KUGUDAOKE-DRUNK.description": "Unplayable. For each Drunk or Tipsy card in your hand, deal 1 additional damage this turn. At the end of your turn, gain 1 Vulnerable for each Drunk or Tipsy card in your hand.",
+  "KUGUDAOKE-DRUNK.description": "Unplayable. At the end of your turn, gain 1 Vulnerable.",
   "KUGUDAOKE-TIPSY.title": "Tipsy",
-  "KUGUDAOKE-TIPSY.description": "Unplayable. For each Drunk or Tipsy card in your hand, deal 1 additional damage this turn. This card also counts as Drunk.",
+  "KUGUDAOKE-TIPSY.description": "Unplayable. At the end of your turn, gain 1 Vulnerable. This card also counts as Drunk.",
   "KUGUDAOKE-PICKPOCKET.title": "Pickpocket",
   "KUGUDAOKE-PICKPOCKET.description": "Deal {Damage} damage and remove {Buffs} of the target's Buffs. Critical: Gain Vitality and Agility equal to the number of Buffs removed."
 }
