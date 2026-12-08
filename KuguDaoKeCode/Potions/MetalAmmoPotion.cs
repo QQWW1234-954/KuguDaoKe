@@ -3,6 +3,7 @@ using BaseLib.Abstracts;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Potions;
+using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using KuguDaoKe.KuguDaoKeCode.Character;
 using KuguDaoKe.KuguDaoKeCode.Mechanics;
