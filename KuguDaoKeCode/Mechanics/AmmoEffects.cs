@@ -26,7 +26,7 @@ public static class AmmoEffects
     public static async Task BeforeFiring(PlayerChoiceContext context, CardModel source, CardPlay play, AmmoType ammo, decimal damage)
     {
         if (ammo == AmmoType.Piercing && play.Target is { } target)
-            await CreatureCmd.LoseBlock(target, damage);
+            await CreatureCmd.LoseBlock(context, target, damage, source.Owner.Creature);
     }
 
     public static async Task AfterFiring(PlayerChoiceContext context, CardModel source, CardPlay play, AmmoType ammo)
