@@ -6,7 +6,7 @@ using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.Entities.Cards;
-using MegaCrit.Sts2.Core.Combat;
+using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using KuguDaoKe.KuguDaoKeCode.Cards;
 using MegaCrit.Sts2.Core.Models;
@@ -73,9 +73,9 @@ public sealed class CowboyRevolver : CustomRelicModel
     }
 
 
-    public override Task BeforeSideTurnStart(PlayerChoiceContext choiceContext, CombatSide side, CombatState combatState)
+    public override Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
     {
-        if (side == CombatSide.Player)
+        if (player == Owner)
             AmmoMagazineRegistry.Get(Owner).ResetTurnCounters();
 
         return Task.CompletedTask;
