@@ -3,7 +3,7 @@ using Godot;
 using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
-using MegaCrit.Sts2.Core.Models.Relics;
+using MegaCrit.Sts2.Core.Models.Relics;\nusing KuguDaoKe.KuguDaoKeCode.Cards;\nusing KuguDaoKe.KuguDaoKeCode.Relics;
 
 namespace KuguDaoKe.KuguDaoKeCode.Character;
 
@@ -32,7 +32,7 @@ public class KuguDaoKe : PlaceholderCharacterModel
     // 临时沿用原版遗物，待牛仔左轮实现后替换。
     public override IReadOnlyList<RelicModel> StartingRelics =>
     [
-        ModelDb.Relic<BurningBlood>()
+        ModelDb.Relic<CowboyRevolver>()
     ];
 
     public override CardPoolModel CardPool => ModelDb.CardPool<KuguDaoKeCardPool>();
