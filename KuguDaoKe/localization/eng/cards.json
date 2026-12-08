@@ -87,5 +87,7 @@
   "KUGUDAOKE-CHEATER.description": "Choose a card from your draw pile and add it to your hand. If it does not have Retain, give it Retain. If it already has Retain, reduce its cost by 1 until played.",
   "KUGUDAOKE-CHEATER.selectionScreenPrompt": "Choose a card to add to your hand and give it Retain.",
   "KUGUDAOKE-LIFE_ON_THE_LINE.title": "Life on the Line",
-  "KUGUDAOKE-LIFE_ON_THE_LINE.description": "Deal {Damage} damage. Each time you load or fire a bullet this turn, this card costs 1 less."
+  "KUGUDAOKE-LIFE_ON_THE_LINE.description": "Deal {Damage} damage. Each time you load or fire a bullet this turn, this card costs 1 less.",
+  "KUGUDAOKE-READY_AND_WAITING.title": "Ready and Waiting",
+  "KUGUDAOKE-READY_AND_WAITING.description": "Fire 1 bullet and deal {Damage} damage. Your next Attack card that fires bullets costs 0. Critical: Load 1 Metal Bullet."
 }
