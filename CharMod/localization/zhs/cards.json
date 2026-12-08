@@ -28,5 +28,9 @@
   "KUGUDAOKE-ROULETTE.title": "轮盘赌",
   "KUGUDAOKE-ROULETTE.description": "造成 {Damage} 点伤害。命中要害：额外造成 {CriticalDamage} 点伤害。",
   "KUGUDAOKE-BULLET_RAIN.title": "弹雨倾盆",
-  "KUGUDAOKE-BULLET_RAIN.description": "造成 {Damage} 点伤害并退膛●●。每当因此触发金属弹的退膛效果，额外攻击一次，造成 {MetalBonus} 点伤害。"
+  "KUGUDAOKE-BULLET_RAIN.description": "造成 {Damage} 点伤害并退膛●●。每当因此触发金属弹的退膛效果，额外攻击一次，造成 {MetalBonus} 点伤害。",
+  "KUGUDAOKE-INTIMIDATION.title": "恐吓",
+  "KUGUDAOKE-INTIMIDATION.description": "对所有敌人造成 {Damage} 点伤害。若敌人的意图不是攻击，则对其施加 {Weak} 层虚弱与 {Vulnerable} 层易损。",
+  "KUGUDAOKE-FLOWING_BULLET_DANCE.title": "流光弹舞",
+  "KUGUDAOKE-FLOWING_BULLET_DANCE.description": "击发●。对所有敌人造成 {Damage} 点伤害两次。每当有敌人因此受到伤害时，获得 {Agility} 点灵巧。"
 }
