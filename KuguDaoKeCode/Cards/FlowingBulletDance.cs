@@ -24,10 +24,11 @@ public sealed class FlowingBulletDance() : KuguDaoKeCard(2, CardType.Attack, Car
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         var targets = CombatState!.HittableEnemies.ToList();
-        var fired = AmmoMagazineRegistry.Get(Owner).Fire(1);
+        var magazine = AmmoMagazineRegistry.Get(Owner);
+        var fired = magazine.Fire(1);
         decimal damage = DynamicVars.Damage.BaseValue;
         if (fired.Count > 0)
-            damage += AmmoEffects.FiringDamage(fired[0]);
+            damage += AmmoEffects.FiringDamage(fired[0], magazine.LastFiredBulletNumbers[0]);
 
         var attack = DamageCmd.Attack(damage).WithHitCount(2)
             .FromCard(this, cardPlay).TargetingAllOpponents(CombatState);
