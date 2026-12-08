@@ -9,6 +9,7 @@ using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.ValueProps;
 using KuguDaoKe.KuguDaoKeCode.Powers;
+using KuguDaoKe.KuguDaoKeCode.Relics;
 
 namespace KuguDaoKe.KuguDaoKeCode.Mechanics;
 
@@ -87,5 +88,8 @@ public static class AmmoEffects
                 await CardPileCmd.Draw(context, 1m, source.Owner);
                 break;
         }
+
+        if (source.Owner.GetRelic<BrassCatcher>() is not null)
+            await CreatureCmd.GainBlock(source.Owner.Creature, 2m, ValueProp.Unpowered, play);
     }
 }
