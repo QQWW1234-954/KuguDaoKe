@@ -20,12 +20,13 @@ public sealed class Barrage() : KuguDaoKeCard(1, CardType.Attack, CardRarity.Com
         if (cardPlay.Target is null)
             return;
 
-        var fired = AmmoMagazineRegistry.Get(Owner).Fire(2);
+        var magazine = AmmoMagazineRegistry.Get(Owner);
+        var fired = magazine.Fire(2);
         for (int i = 0; i < 2; i++)
         {
             decimal damage = DynamicVars.Damage.BaseValue;
             if (i < fired.Count)
-                damage += AmmoEffects.FiringDamage(fired[i]);
+                damage += AmmoEffects.FiringDamage(fired[i], magazine.LastFiredBulletNumbers[i]);
 
             await DamageCmd.Attack(damage).FromCard(this, cardPlay)
                 .Targeting(cardPlay.Target).Execute(choiceContext);
