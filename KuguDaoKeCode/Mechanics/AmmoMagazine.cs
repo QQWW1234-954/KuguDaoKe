@@ -19,6 +19,8 @@ public sealed class AmmoMagazine
     public int Capacity { get; private set; }
     public int Count => _slots.Count;
     public int TotalFiredThisCombat { get; private set; }
+    public int LoadedThisTurn { get; private set; }
+    public int FiredThisTurn { get; private set; }
     public bool IsEmpty => _slots.Count == 0;
     public bool IsFull => _slots.Count >= Capacity;
     public IReadOnlyList<AmmoType> Slots => _slots.AsReadOnly();
@@ -46,6 +48,7 @@ public sealed class AmmoMagazine
         }
 
         _slots.Add(ammo);
+        LoadedThisTurn++;
         Changed?.Invoke();
         return ejected;
     }
@@ -65,6 +68,7 @@ public sealed class AmmoMagazine
         var fired = _slots.Take(count).ToArray();
         _slots.RemoveRange(0, count);
         TotalFiredThisCombat += count;
+        FiredThisTurn += count;
         Changed?.Invoke();
         return fired;
     }
@@ -128,6 +132,12 @@ public sealed class AmmoMagazine
 
         Capacity = checked(Capacity + amount);
         Changed?.Invoke();
+    }
+
+    public void ResetTurnCounters()
+    {
+        LoadedThisTurn = 0;
+        FiredThisTurn = 0;
     }
 
     public void Clear()
