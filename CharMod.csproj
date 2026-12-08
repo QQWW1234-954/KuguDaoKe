@@ -1,5 +1,4 @@
-<Project Sdk="Godot.NET.Sdk/4.5.1" InitialTargets="CheckDependencyPaths">
-  <Import Project="./Sts2PathDiscovery.props"/>
+<Project Sdk="Godot.NET.Sdk/4.5.1">
   <PropertyGroup>
     <TargetFramework>net9.0</TargetFramework>
     <ImplicitUsings>true</ImplicitUsings>
@@ -10,21 +9,15 @@
     <GodotDisabledSourceGenerators>GodotPluginsInitializer</GodotDisabledSourceGenerators>
     <NoWarn>$(NoWarn);MSB3270</NoWarn>
   </PropertyGroup>
-  <ItemGroup Condition="Exists('$(Sts2DataDir)')">
-    <Reference Include="0Harmony">
-      <HintPath>$(Sts2DataDir)/0Harmony.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="sts2">
-      <HintPath>$(Sts2DataDir)/sts2.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-  </ItemGroup>
+
+  <!-- CI 使用公开的 0.113.0 reference stubs，不需要下载或分发游戏本体 DLL。
+       在本机有游戏安装时，可改为直接引用对应版本的游戏程序集。 -->
   <ItemGroup>
+    <PackageReference Include="lamali.StS2.RefLib" Version="0.113.0" PrivateAssets="All"/>
     <PackageReference Include="Alchyr.Sts2.BaseLib" Version="*" PrivateAssets="All"/>
     <PackageReference Include="Alchyr.Sts2.ModAnalyzers" Version="*"/>
-    <AdditionalFiles Include="CharMod/localization/**/*.json"/>
   </ItemGroup>
+
   <ItemGroup>
     <Compile Remove="CharMod/**"/>
     <Compile Remove="images/**"/>
@@ -34,8 +27,4 @@
     <None Include="project.godot"/>
     <None Include="CharMod/**"/>
   </ItemGroup>
-  <Target Name="CheckDependencyPaths">
-    <Error Text="Slay the Spire 2 data not found at '$(Sts2DataDir)'. Set Sts2Path or Sts2DataDir."
-           Condition="'$(Sts2DataDir)' == '' or !Exists('$(Sts2DataDir)')"/>
-  </Target>
 </Project>

@@ -1,0 +1,43 @@
+name: Build KuguDaoKe Mod
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+
+      - name: Restore dependencies
+        run: dotnet restore CharMod.csproj
+
+      - name: Build mod assembly
+        run: dotnet build CharMod.csproj --configuration Release --no-restore
+
+      - name: Prepare mod package
+        shell: bash
+        run: |
+          mkdir -p dist/KuguDaoKe
+          cp bin/Release/net9.0/KuguDaoKe.dll dist/KuguDaoKe/
+          cp CharMod.json dist/KuguDaoKe/
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: KuguDaoKe-mod
+          path: dist/KuguDaoKe/
+          if-no-files-found: error
