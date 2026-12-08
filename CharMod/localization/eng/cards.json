@@ -28,5 +28,9 @@
   "KUGUDAOKE-ROULETTE.title": "Roulette",
   "KUGUDAOKE-ROULETTE.description": "Deal {Damage} damage. Critical: Deal {CriticalDamage} additional damage.",
   "KUGUDAOKE-BULLET_RAIN.title": "Bullet Rain",
-  "KUGUDAOKE-BULLET_RAIN.description": "Deal {Damage} damage and Eject 2. Each time a Metal Bullet's ejection effect triggers this way, attack again for {MetalBonus} damage."
+  "KUGUDAOKE-BULLET_RAIN.description": "Deal {Damage} damage and Eject 2. Each time a Metal Bullet's ejection effect triggers this way, attack again for {MetalBonus} damage.",
+  "KUGUDAOKE-INTIMIDATION.title": "Intimidation",
+  "KUGUDAOKE-INTIMIDATION.description": "Deal {Damage} damage to ALL enemies. If an enemy does not intend to attack, apply {Weak} Weak and {Vulnerable} Vulnerable to it.",
+  "KUGUDAOKE-FLOWING_BULLET_DANCE.title": "Flowing Bullet Dance",
+  "KUGUDAOKE-FLOWING_BULLET_DANCE.description": "Fire 1. Deal {Damage} damage to ALL enemies twice. Whenever an enemy is hit, gain {Agility} Agility."
 }
