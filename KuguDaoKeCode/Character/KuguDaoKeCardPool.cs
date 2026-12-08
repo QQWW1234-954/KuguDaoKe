@@ -11,4 +11,5 @@ public class KuguDaoKeCardPool : CustomCardPoolModel
     public override float V => 0.72f;
     public override Color DeckEntryCardColor => new("8b2635");
     public override bool IsColorless => false;
+    public override bool SeenByDefault => true;
 }
