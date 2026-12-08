@@ -74,5 +74,7 @@
   "KUGUDAOKE-ARSENAL.title": "Arsenal",
   "KUGUDAOKE-ARSENAL.description": "Gain {Strength} Strength. Load 2 Fire Bullets, 2 Ice Bullets, and 2 Piercing Bullets. Exhaust.",
   "KUGUDAOKE-OLD_TRICK.title": "Old Trick",
-  "KUGUDAOKE-OLD_TRICK.description": "Lose {AgilityLoss} Agility. Draw 1 card next turn. Return this card to your hand. Ethereal."
+  "KUGUDAOKE-OLD_TRICK.description": "Lose {AgilityLoss} Agility. Draw 1 card next turn. Return this card to your hand. Ethereal.",
+  "KUGUDAOKE-SCORN.title": "Scorn",
+  "KUGUDAOKE-SCORN.description": "Apply Weak and Vulnerable to ALL enemies equal to your energy cap. Lose 4 Agility and Vigor. Upgrade: lose only 2."
 }
