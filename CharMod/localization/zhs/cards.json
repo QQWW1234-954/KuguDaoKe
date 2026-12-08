@@ -36,7 +36,7 @@
   "KUGUDAOKE-SLIGHT_CHANGE.title": "稍作变化",
   "KUGUDAOKE-SLIGHT_CHANGE.description": "将弹仓中最多 {Ammo} 颗子弹随机变化为其他常规子弹。若场上有敌人拥有易损，抽 1 张牌。",
   "KUGUDAOKE-OPEN_MAGAZINE.title": "开放性弹仓",
-  "KUGUDAOKE-OPEN_MAGAZINE.description": "对所有敌人造成等同于弹仓中子弹数量两倍的伤害。升级后改为三倍。",
+  "KUGUDAOKE-OPEN_MAGAZINE.description": "对所有敌人造成弹仓中子弹数量的 {Multiplier} 倍伤害。命中要害：在下回合抽 1 张牌。",
   "KUGUDAOKE-FIREWORKS.title": "火花四溅",
   "KUGUDAOKE-FIREWORKS.description": "对所有敌人造成 {Damage} 点伤害。场上每有一名拥有易损的敌人，此牌额外攻击一次。",
   "KUGUDAOKE-STORM_APPROACHES.title": "风暴来临",
