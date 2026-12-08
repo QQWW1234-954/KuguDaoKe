@@ -5,6 +5,7 @@ using HarmonyLib;
 using MegaCrit.Sts2.Core.Modding;
 using MegaCrit.Sts2.Core.Models;
 using KuguDaoKe.KuguDaoKeCode.Powers;
+using KuguDaoKe.KuguDaoKeCode.Mechanics;
 
 namespace KuguDaoKe;
 
@@ -18,6 +19,8 @@ public partial class MainFile : Node
 
     public static void Initialize()
     {
+        KuguDaoKeKeywordRegistry.Register();
+
         var assembly = Assembly.GetExecutingAssembly();
         var harmony = new Harmony(ModId);
         harmony.PatchAll(assembly);
