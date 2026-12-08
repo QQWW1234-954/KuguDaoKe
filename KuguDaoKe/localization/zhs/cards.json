@@ -68,5 +68,7 @@
   "KUGUDAOKE-INTOXICATION.title": "酩酊",
   "KUGUDAOKE-INTOXICATION.description": "造成 {Damage} 点伤害。将手牌中所有非攻击牌洗入抽牌堆，每洗入 2 张牌，将 1 张醉酒加入手牌。",
   "KUGUDAOKE-MUDDY_DRUNK.title": "烂醉如泥",
-  "KUGUDAOKE-MUDDY_DRUNK.description": "获得 {Block} 点格挡。将 1 张醉酒分别加入抽牌堆与弃牌堆。"
+  "KUGUDAOKE-MUDDY_DRUNK.description": "获得 {Block} 点格挡。将 1 张醉酒分别加入抽牌堆与弃牌堆。",
+  "KUGUDAOKE-ANCIENT_FOCUSED_FIRE.title": "弹道裁决",
+  "KUGUDAOKE-ANCIENT_FOCUSED_FIRE.description": "击发最多 2 颗子弹。造成 {Damage} 点伤害并施加 {Vulnerable} 层易损。"
 }
