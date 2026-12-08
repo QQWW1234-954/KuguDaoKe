@@ -68,5 +68,7 @@
   "KUGUDAOKE-INTOXICATION.title": "Intoxication",
   "KUGUDAOKE-INTOXICATION.description": "Deal {Damage} damage. Shuffle all non-Attack cards in your hand into your draw pile. For every 2 cards shuffled, add 1 Drunk to your hand.",
   "KUGUDAOKE-MUDDY_DRUNK.title": "Muddy Drunk",
-  "KUGUDAOKE-MUDDY_DRUNK.description": "Gain {Block} Block. Add 1 Drunk to your draw pile and 1 Drunk to your discard pile."
+  "KUGUDAOKE-MUDDY_DRUNK.description": "Gain {Block} Block. Add 1 Drunk to your draw pile and 1 Drunk to your discard pile.",
+  "KUGUDAOKE-ANCIENT_FOCUSED_FIRE.title": "Ballistic Verdict",
+  "KUGUDAOKE-ANCIENT_FOCUSED_FIRE.description": "Fire up to 2 bullets. Deal {Damage} damage and apply {Vulnerable} Vulnerable."
 }
