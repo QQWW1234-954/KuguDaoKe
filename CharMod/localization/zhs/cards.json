@@ -22,5 +22,7 @@
   "KUGUDAOKE-GUN_BUTT_SWING.title": "枪托回旋",
   "KUGUDAOKE-GUN_BUTT_SWING.description": "造成 {Damage} 点伤害，获得 {Agility} 点灵巧。",
   "KUGUDAOKE-HIDDEN_EQUIPMENT.title": "隐秘装备",
-  "KUGUDAOKE-HIDDEN_EQUIPMENT.description": "获得 {Block} 点格挡。装填 1 颗金属弹。退膛●。"
+  "KUGUDAOKE-HIDDEN_EQUIPMENT.description": "获得 {Block} 点格挡。装填 1 颗金属弹。退膛●。",
+  "KUGUDAOKE-STARTLED_BIRD.title": "惊弓之鸟",
+  "KUGUDAOKE-STARTLED_BIRD.description": "造成 {Damage} 点伤害。退膛●●。每退膛一颗子弹，此牌额外造成 {EjectDamage} 点伤害。"
 }
