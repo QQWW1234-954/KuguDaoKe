@@ -11,7 +11,7 @@ using KuguDaoKe.KuguDaoKeCode.Mechanics;
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class Barrage() : KuguDaoKeCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
+public sealed class Barrage() : KuguDaoKeCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy), IFireCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(0m, ValueProp.Move)];
 
