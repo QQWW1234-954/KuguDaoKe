@@ -13,7 +13,7 @@ using KuguDaoKe.KuguDaoKeCode.Powers;
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class Bombardment() : KuguDaoKeCard(3, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy)
+public sealed class Bombardment() : KuguDaoKeCard(3, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy), IFireCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(24m, ValueProp.Move)];
 
