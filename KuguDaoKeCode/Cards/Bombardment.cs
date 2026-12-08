@@ -22,10 +22,11 @@ public sealed class Bombardment() : KuguDaoKeCard(3, CardType.Attack, CardRarity
         if (cardPlay.Target is null)
             return;
 
-        var fired = AmmoMagazineRegistry.Get(Owner).Fire(2);
+        var magazine = AmmoMagazineRegistry.Get(Owner);
+        var fired = magazine.Fire(2);
         decimal damage = DynamicVars.Damage.BaseValue;
-        foreach (var ammo in fired)
-            damage += AmmoEffects.FiringDamage(ammo);
+        for (int i = 0; i < fired.Count; i++)
+            damage += AmmoEffects.FiringDamage(fired[i], magazine.LastFiredBulletNumbers[i]);
 
         await DamageCmd.Attack(damage).FromCard(this, cardPlay)
             .Targeting(cardPlay.Target).Execute(choiceContext);
