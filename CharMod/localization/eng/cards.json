@@ -82,5 +82,8 @@
   "KUGUDAOKE-DRUNKEN_FIST.title": "Drunken Fist",
   "KUGUDAOKE-DRUNKEN_FIST.description": "Deal {Damage} damage. For each Drunk card in your deck, this card deals {DrunkBonus} additional damage.",
   "KUGUDAOKE-LIFE_ON_THE_LINE.title": "Life on the Line",
-  "KUGUDAOKE-LIFE_ON_THE_LINE.description": "Deal {Damage} damage. Each time you load or fire a bullet this turn, this card costs 1 less."
+  "KUGUDAOKE-LIFE_ON_THE_LINE.description": "Deal {Damage} damage. Each time you load or fire a bullet this turn, this card costs 1 less.",
+  "KUGUDAOKE-CHEATER.title": "Cheater",
+  "KUGUDAOKE-CHEATER.description": "Choose a card from your draw pile and add it to your hand. If it does not have Retain, give it Retain. If it already has Retain, reduce its cost by 1 until played.",
+  "KUGUDAOKE-CHEATER.selectionScreenPrompt": "Choose a card to add to your hand and give it Retain."
 }
