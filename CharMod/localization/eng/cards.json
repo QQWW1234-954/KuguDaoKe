@@ -60,5 +60,13 @@
   "KUGUDAOKE-TIPSY.title": "Tipsy",
   "KUGUDAOKE-TIPSY.description": "Unplayable. At the end of your turn, gain 1 Vulnerable. This card also counts as Drunk.",
   "KUGUDAOKE-PICKPOCKET.title": "Pickpocket",
-  "KUGUDAOKE-PICKPOCKET.description": "Deal {Damage} damage and remove {Buffs} of the target's Buffs. Critical: Gain Vitality and Agility equal to the number of Buffs removed."
+  "KUGUDAOKE-PICKPOCKET.description": "Deal {Damage} damage and remove {Buffs} of the target's Buffs. Critical: Gain Vitality and Agility equal to the number of Buffs removed.",
+  "KUGUDAOKE-VULTURE_SCAVENGE.title": "Carrion Vulture",
+  "KUGUDAOKE-VULTURE_SCAVENGE.description": "Deal {Damage} damage. Critical: Exhaust all Drunk and Tipsy cards in your hand. Gain that much Energy next turn.",
+  "KUGUDAOKE-MIST_THOUGHTS.title": "Misty Thoughts",
+  "KUGUDAOKE-MIST_THOUGHTS.description": "Add 1 Drunk to your hand. Draw {Draw} cards.",
+  "KUGUDAOKE-INTOXICATION.title": "Intoxication",
+  "KUGUDAOKE-INTOXICATION.description": "Deal {Damage} damage. Shuffle all non-Attack cards in your hand into your draw pile. For every 2 cards shuffled, add 1 Drunk to your hand.",
+  "KUGUDAOKE-MUDDY_DRUNK.title": "Dead Drunk",
+  "KUGUDAOKE-MUDDY_DRUNK.description": "Gain {Block} Block. Add 1 Drunk to your draw pile and 1 Drunk to your discard pile."
 }
