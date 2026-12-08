@@ -36,11 +36,6 @@ jobs:
       - name: Build mod assembly
         run: dotnet build CharMod.csproj --configuration Release --no-restore
 
-      - name: Prepare Godot solution
-        run: |
-          dotnet new sln --name KuguDaoKe
-          dotnet sln KuguDaoKe.sln add CharMod.csproj
-
       - name: Prepare mod package
         shell: bash
         run: |
