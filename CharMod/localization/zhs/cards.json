@@ -2,7 +2,5 @@
   "KUGUDAOKE-FOCUSED_FIRE.title": "火力集中",
   "KUGUDAOKE-FOCUSED_FIRE.description": "击发 {Damage} 点伤害并施加 {Vulnerable} 层易损。",
   "KUGUDAOKE-RELOAD.title": "再装填",
-  "KUGUDAOKE-RELOAD.description": "装填 {Ammo:plural:一颗|# 颗}金属弹。将此牌返回你的手牌。",
-  "KUGUDAOKE-COWBOY_REVOLVER.title": "牛仔左轮",
-  "KUGUDAOKE-COWBOY_REVOLVER.description": "获得 6 个弹仓槽位。战斗开始时，装填一颗金属弹。"
-}\n
+  "KUGUDAOKE-RELOAD.description": "装填 {Ammo:plural:一颗|# 颗}金属弹。将此牌返回你的手牌。"
+}
