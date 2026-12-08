@@ -85,5 +85,7 @@
   "KUGUDAOKE-DRUNKEN_FIST.description": "造成 {Damage} 点伤害。你的牌组中每有一张醉酒，此牌伤害额外增加 {DrunkBonus} 点。",
   "KUGUDAOKE-CHEATER.title": "老千",
   "KUGUDAOKE-CHEATER.description": "从抽牌堆选择 1 张牌加入手牌。若该牌没有保留，则赋予保留；若已有保留，则其下次打出时费用减少 1。",
-  "KUGUDAOKE-CHEATER.selectionScreenPrompt": "选择一张牌加入手牌并赋予保留。"
+  "KUGUDAOKE-CHEATER.selectionScreenPrompt": "选择一张牌加入手牌并赋予保留。",
+  "KUGUDAOKE-LIFE_ON_THE_LINE.title": "命火一线",
+  "KUGUDAOKE-LIFE_ON_THE_LINE.description": "造成 {Damage} 点伤害。本回合每次装填或击发子弹，此牌费用减少 1 点。"
 }
