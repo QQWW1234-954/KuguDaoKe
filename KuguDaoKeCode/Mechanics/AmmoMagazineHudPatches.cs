@@ -3,7 +3,7 @@ using MegaCrit.Sts2.Core.Context;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Combat;
-using KuguDaoKe.KuguDaoKeCode.Character;
+using KuguCharacter = KuguDaoKe.KuguDaoKeCode.Character.KuguDaoKe;
 
 namespace KuguDaoKe.KuguDaoKeCode.Mechanics;
 
@@ -15,8 +15,8 @@ internal static class AmmoMagazineHudActivatePatch
     {
         AmmoMagazineHud.RemoveFrom(__instance.EnergyCounterContainer);
 
-        Player player = LocalContext.GetMe(state);
-        if (player.Character is not KuguDaoKe)
+        Player? player = LocalContext.GetMe(state);
+        if (player == null || player.Character is not KuguCharacter)
             return;
 
         var hud = new AmmoMagazineHud(AmmoMagazineRegistry.Get(player));
