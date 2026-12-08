@@ -6,6 +6,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using KuguDaoKe.KuguDaoKeCode.Powers;
+using MegaCrit.Sts2.Core.Models.Powers;
 
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
@@ -24,7 +25,7 @@ public sealed class FireWalking() : KuguDaoKeCard(1, CardType.Skill, CardRarity.
             await PowerCmd.Remove(agilityPower);
         }
 
-        await PowerCmd.Apply<VitalityPower>(choiceContext, Owner.Creature,
+        await PowerCmd.Apply<VigorPower>(choiceContext, Owner.Creature,
             DynamicVars["Vitality"].BaseValue + agility, Owner.Creature, this);
     }
 
