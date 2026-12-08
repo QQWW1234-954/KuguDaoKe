@@ -15,8 +15,10 @@ using KuguDaoKe.KuguDaoKeCode.Mechanics;
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class FocusedFire() : KuguDaoKeCard(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy), ITranscendenceCard
+public sealed class FocusedFire : KuguDaoKeCard, ITranscendenceCard
 {
+    public FocusedFire() : base(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy, autoAdd: false) { }
+
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DamageVar(8m, ValueProp.Move),
@@ -31,9 +33,7 @@ public sealed class FocusedFire() : KuguDaoKeCard(1, CardType.Attack, CardRarity
         var fired = AmmoMagazineRegistry.Get(Owner).Fire(1);
         decimal damage = DynamicVars.Damage.BaseValue;
         foreach (var ammo in fired)
-        {
             damage += AmmoEffects.FiringDamage(ammo);
-        }
 
         await DamageCmd.Attack(damage).FromCard(this, cardPlay).Targeting(cardPlay.Target)
             .WithHitFx("vfx/vfx_attack_slash").Execute(choiceContext);
