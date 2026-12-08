@@ -52,5 +52,5 @@
   "KUGUDAOKE-FIRE_WALKING.title": "Walking Through Fire",
   "KUGUDAOKE-FIRE_WALKING.description": "Gain {Vitality} Vitality. Convert all Agility into Vitality.",
   "KUGUDAOKE-BOMBARDMENT.title": "Bombardment",
-  "KUGUDAOKE-BOMBARDMENT.description": "Deal {Damage} damage. Critical: Do not lose Agility or Vigor. Otherwise, lose 6 Agility and 6 Vigor."
+  "KUGUDAOKE-BOMBARDMENT.description": "Fire 2. Deal {Damage} damage. Lose 6 Agility and 6 Vigor. Critical: Do not lose Agility or Vigor."
 }

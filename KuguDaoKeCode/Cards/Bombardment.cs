@@ -13,30 +13,37 @@ using KuguDaoKe.KuguDaoKeCode.Powers;
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class Bombardment() : KuguDaoKeCard(3, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
+public sealed class Bombardment() : KuguDaoKeCard(3, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars =>
-        [new DamageVar(24m, ValueProp.Move)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(24m, ValueProp.Move)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         if (cardPlay.Target is null)
             return;
 
+        var fired = AmmoMagazineRegistry.Get(Owner).Fire(2);
+        decimal damage = DynamicVars.Damage.BaseValue;
+        foreach (var ammo in fired)
+            damage += AmmoEffects.FiringDamage(ammo);
+
+        await DamageCmd.Attack(damage).FromCard(this, cardPlay)
+            .Targeting(cardPlay.Target).Execute(choiceContext);
+
         bool critical = await CriticalHitResolver.TryTrigger(choiceContext, cardPlay.Target);
         if (!critical)
         {
             var agility = Owner.Creature.GetPower<AgilityPower>();
-            for (int i = 0; i < 6 && agility is not null && agility.Amount > 0; i++)
-                await PowerCmd.Decrement(agility);
+            if (agility is not null && agility.Amount > 0)
+                await PowerCmd.ModifyAmount(agility, -System.Math.Min(6, agility.Amount), Owner.Creature, this, false);
 
             var vigor = Owner.Creature.GetPower<VigorPower>();
-            for (int i = 0; i < 6 && vigor is not null && vigor.Amount > 0; i++)
-                await PowerCmd.Decrement(vigor);
+            if (vigor is not null && vigor.Amount > 0)
+                await PowerCmd.ModifyAmount(vigor, -System.Math.Min(6, vigor.Amount), Owner.Creature, this, false);
         }
 
-        await DamageCmd.Attack(DynamicVars.Damage.BaseValue).FromCard(this, cardPlay)
-            .Targeting(cardPlay.Target).Execute(choiceContext);
+        foreach (var ammo in fired)
+            await AmmoEffects.AfterFiring(choiceContext, this, cardPlay, ammo, damage);
     }
 
     protected override void OnUpgrade() => DynamicVars.Damage.UpgradeValueBy(6m);

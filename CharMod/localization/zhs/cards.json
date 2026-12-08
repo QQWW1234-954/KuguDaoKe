@@ -52,5 +52,5 @@
   "KUGUDAOKE-FIRE_WALKING.title": "踏火而行",
   "KUGUDAOKE-FIRE_WALKING.description": "获得 {Vitality} 点活力，将所有灵巧转换为活力。",
   "KUGUDAOKE-BOMBARDMENT.title": "轰击",
-  "KUGUDAOKE-BOMBARDMENT.description": "造成 {Damage} 点伤害。命中要害：不再失去灵巧与活力。否则，失去 6 点灵巧与活力。"
+  "KUGUDAOKE-BOMBARDMENT.description": "击发●●。造成 {Damage} 点伤害，自身失去 6 点灵巧与活力。命中要害：不再失去灵巧与活力。"
 }

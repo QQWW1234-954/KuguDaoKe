@@ -12,7 +12,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class Fireworks() : KuguDaoKeCard(2, CardType.Attack, CardRarity.Uncommon, TargetType.AllEnemies)
+public sealed class Fireworks() : KuguDaoKeCard(2, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
