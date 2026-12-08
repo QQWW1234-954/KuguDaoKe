@@ -46,5 +46,7 @@
   "KUGUDAOKE-DEATH_PENETRATION.title": "死亡穿透",
   "KUGUDAOKE-DEATH_PENETRATION.description": "造成 {Damage} 点伤害。此次攻击无视目标格挡；若目标原本拥有格挡，额外造成其格挡值一半的伤害。",
   "KUGUDAOKE-SMOKE_AND_MIRRORS.title": "硝烟弥漫",
-  "KUGUDAOKE-SMOKE_AND_MIRRORS.description": "造成 {Damage} 点伤害并施加 {Vulnerable} 层易损。命中要害：移除目标的力量。"
+  "KUGUDAOKE-SMOKE_AND_MIRRORS.description": "造成 {Damage} 点伤害并施加 {Vulnerable} 层易损。命中要害：移除目标的力量。",
+  "KUGUDAOKE-HAVE_BACKUP.title": "有备无患",
+  "KUGUDAOKE-HAVE_BACKUP.description": "退膛弹仓中所有子弹，将其中一颗被退膛的子弹重新装填。消耗。升级后不再消耗。"
 }
