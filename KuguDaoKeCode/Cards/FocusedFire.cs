@@ -13,7 +13,7 @@ using KuguDaoKe.KuguDaoKeCode.Mechanics;
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class FocusedFire() : KuguDaoKeCard(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy)
+public sealed class FocusedFire() : KuguDaoKeCard(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy), IFireCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
