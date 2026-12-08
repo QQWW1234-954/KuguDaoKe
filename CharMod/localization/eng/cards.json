@@ -14,5 +14,7 @@
   "KUGUDAOKE-KUGU_DAO_KE_STRIKE.title": "Strike",
   "KUGUDAOKE-KUGU_DAO_KE_STRIKE.description": "Deal {Damage} damage.",
   "KUGUDAOKE-KUGU_DAO_KE_DEFEND.title": "Defend",
-  "KUGUDAOKE-KUGU_DAO_KE_DEFEND.description": "Gain {Block} Block."
+  "KUGUDAOKE-KUGU_DAO_KE_DEFEND.description": "Gain {Block} Block.",
+  "KUGUDAOKE-AIM_CALIBRATION.title": "Aim Calibration",
+  "KUGUDAOKE-AIM_CALIBRATION.description": "Deal {Damage} damage. Gain temporary Strength equal to half the number of bullets in your magazine, rounded down."
 }
