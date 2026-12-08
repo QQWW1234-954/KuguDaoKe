@@ -25,7 +25,10 @@ public sealed class FocusedFire() : KuguDaoKeCard(1, CardType.Attack, CardRarity
         var fired = AmmoMagazineRegistry.Get(Owner).Fire(1);
         decimal damage = DynamicVars.Damage.BaseValue;
         foreach (var ammo in fired)
+        {
             damage += AmmoEffects.FiringDamage(ammo);
+            await AmmoEffects.BeforeFiring(choiceContext, this, cardPlay, ammo, damage);
+        }
 
         await DamageCmd.Attack(damage).FromCard(this, cardPlay).Targeting(cardPlay.Target)
             .WithHitFx("vfx/vfx_attack_slash").Execute(choiceContext);
@@ -33,10 +36,7 @@ public sealed class FocusedFire() : KuguDaoKeCard(1, CardType.Attack, CardRarity
         await PowerCmd.Apply<VulnerablePower>(choiceContext, cardPlay.Target,
             DynamicVars["Vulnerable"].BaseValue, Owner.Creature, this);
         foreach (var ammo in fired)
-        {
-            if (ammo == AmmoType.Ice)
-                await PowerCmd.Apply<WeakPower>(choiceContext, cardPlay.Target, 1m, Owner.Creature, this);
-        }
+            await AmmoEffects.AfterFiring(choiceContext, this, cardPlay, ammo);
     }
 
     protected override void OnUpgrade()
