@@ -12,7 +12,7 @@ using KuguDaoKe.KuguDaoKeCode.Mechanics;
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
 [Pool(typeof(Character.KuguDaoKeCardPool))]
-public sealed class OpenMagazine() : KuguDaoKeCard(0, CardType.Attack, CardRarity.Uncommon, TargetType.AllEnemies)
+public sealed class OpenMagazine() : KuguDaoKeCard(0, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
@@ -21,13 +21,14 @@ public sealed class OpenMagazine() : KuguDaoKeCard(0, CardType.Attack, CardRarit
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        var targets = CombatState!.HittableEnemies.ToList();
         int bullets = AmmoMagazineRegistry.Get(Owner).Count;
         decimal damage = bullets * DynamicVars["Multiplier"].BaseValue;
         await DamageCmd.Attack(damage).FromCard(this, cardPlay)
-            .TargetingAllOpponents(CombatState!).Execute(choiceContext);
+            .TargetingAllOpponents(CombatState).Execute(choiceContext);
 
         bool triggered = false;
-        foreach (var enemy in CombatState!.HittableEnemies.ToList())
+        foreach (var enemy in targets)
         {
             if (await CriticalHitResolver.TryTrigger(choiceContext, enemy))
                 triggered = true;
