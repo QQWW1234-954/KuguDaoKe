@@ -1,0 +1,14 @@
+{
+  "id": "KuguDaoKe",
+  "name": "枯骨镖客",
+  "author": "QQWW1234-954",
+  "description": "被债务押上赌桌的狂徒，困于弹仓与扳机的抉择中。",
+  "version": "0.1.0",
+  "min_game_version": "0.113.1",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [
+    {"id": "BaseLib", "min_version": "3.3.0"}
+  ],
+  "affects_gameplay": true
+}
