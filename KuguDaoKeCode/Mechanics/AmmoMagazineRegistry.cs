@@ -10,7 +10,10 @@ public static class AmmoMagazineRegistry
 
     private static AmmoMagazine Create(Player player)
     {
-        var magazine = new AmmoMagazine();
+        bool isMagicShooter = player.GetRelic<CowboyRevolver>() is CowboyRevolverAncient;
+        var magazine = new AmmoMagazine(
+            isMagicShooter ? 7 : AmmoMagazine.DefaultCapacity,
+            metalBecomesMagic: isMagicShooter);
         magazine.Changed += () => player.GetRelic<CowboyRevolver>()?.UpdateMagazineDisplay(magazine);
         return magazine;
     }
