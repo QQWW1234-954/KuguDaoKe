@@ -10,5 +10,9 @@
   "KUGUDAOKE-PRELOAD_ICE.title": "预备冰霜弹",
   "KUGUDAOKE-PRELOAD_ICE.description": "装填 2 颗冰霜弹。消耗。",
   "KUGUDAOKE-PRELOAD_PIERCING.title": "预备穿甲弹",
-  "KUGUDAOKE-PRELOAD_PIERCING.description": "装填 2 颗穿甲弹。消耗。"
+  "KUGUDAOKE-PRELOAD_PIERCING.description": "装填 2 颗穿甲弹。消耗。",
+  "KUGUDAOKE-KUGU_DAO_KE_STRIKE.title": "打击",
+  "KUGUDAOKE-KUGU_DAO_KE_STRIKE.description": "造成 {Damage} 点伤害。",
+  "KUGUDAOKE-KUGU_DAO_KE_DEFEND.title": "防御",
+  "KUGUDAOKE-KUGU_DAO_KE_DEFEND.description": "获得 {Block} 点格挡。"
 }
