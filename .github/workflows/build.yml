@@ -32,7 +32,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p dist/KuguDaoKe
-          cp bin/Release/net9.0/KuguDaoKe.dll dist/KuguDaoKe/
+          cp .godot/mono/temp/bin/Release/KuguDaoKe.dll dist/KuguDaoKe/
           cp CharMod.json dist/KuguDaoKe/
 
       - name: Upload build artifact
