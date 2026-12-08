@@ -34,5 +34,17 @@
   "KUGUDAOKE-FLOWING_BULLET_DANCE.title": "流光弹舞",
   "KUGUDAOKE-FLOWING_BULLET_DANCE.description": "击发●。对所有敌人造成 {Damage} 点伤害两次。每当有敌人因此受到伤害时，获得 {Agility} 点灵巧。",
   "KUGUDAOKE-SLIGHT_CHANGE.title": "稍作变化",
-  "KUGUDAOKE-SLIGHT_CHANGE.description": "将弹仓中最多 {Ammo} 颗子弹随机变化为其他常规子弹。若场上有敌人拥有易损，抽 1 张牌。"
+  "KUGUDAOKE-SLIGHT_CHANGE.description": "将弹仓中最多 {Ammo} 颗子弹随机变化为其他常规子弹。若场上有敌人拥有易损，抽 1 张牌。",
+  "KUGUDAOKE-OPEN_MAGAZINE.title": "开放性弹仓",
+  "KUGUDAOKE-OPEN_MAGAZINE.description": "对所有敌人造成等同于弹仓中子弹数量两倍的伤害。升级后改为三倍。",
+  "KUGUDAOKE-FIREWORKS.title": "火花四溅",
+  "KUGUDAOKE-FIREWORKS.description": "对所有敌人造成 {Damage} 点伤害。场上每有一名拥有易损的敌人，此牌额外攻击一次。",
+  "KUGUDAOKE-STORM_APPROACHES.title": "风暴来临",
+  "KUGUDAOKE-STORM_APPROACHES.description": "对所有敌人造成 {Damage} 点伤害，获得 {Strength} 点力量。",
+  "KUGUDAOKE-COVER_PENETRATION.title": "击穿掩体",
+  "KUGUDAOKE-COVER_PENETRATION.description": "击发●。造成 {Damage} 点伤害。命中要害：优先移除目标所有格挡，再造成伤害。",
+  "KUGUDAOKE-DEATH_PENETRATION.title": "死亡穿透",
+  "KUGUDAOKE-DEATH_PENETRATION.description": "造成 {Damage} 点伤害。此次攻击无视目标格挡；若目标原本拥有格挡，额外造成其格挡值一半的伤害。",
+  "KUGUDAOKE-SMOKE_AND_MIRRORS.title": "硝烟弥漫",
+  "KUGUDAOKE-SMOKE_AND_MIRRORS.description": "造成 {Damage} 点伤害并施加 {Vulnerable} 层易损。命中要害：移除目标的力量。"
 }
