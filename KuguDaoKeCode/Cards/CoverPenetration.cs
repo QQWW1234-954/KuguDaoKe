@@ -14,20 +14,18 @@ namespace KuguDaoKe.KuguDaoKeCode.Cards;
 [Pool(typeof(Character.KuguDaoKeCardPool))]
 public sealed class CoverPenetration() : KuguDaoKeCard(1, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars =>
-    [
-        new DamageVar(10m, ValueProp.Move)
-    ];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(10m, ValueProp.Move)];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         if (cardPlay.Target is null)
             return;
 
-        var fired = AmmoMagazineRegistry.Get(Owner).Fire(1);
+        var magazine = AmmoMagazineRegistry.Get(Owner);
+        var fired = magazine.Fire(1);
         decimal damage = DynamicVars.Damage.BaseValue;
-        foreach (var ammo in fired)
-            damage += AmmoEffects.FiringDamage(ammo);
+        for (int i = 0; i < fired.Count; i++)
+            damage += AmmoEffects.FiringDamage(fired[i], magazine.LastFiredBulletNumbers[i]);
 
         if (await CriticalHitResolver.TryTrigger(choiceContext, cardPlay.Target))
             await CreatureCmd.LoseBlock(choiceContext, cardPlay.Target, cardPlay.Target.Block, Owner.Creature);
