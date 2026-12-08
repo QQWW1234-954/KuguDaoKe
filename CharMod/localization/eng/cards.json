@@ -10,5 +10,9 @@
   "KUGUDAOKE-PRELOAD_ICE.title": "Prepare Frost",
   "KUGUDAOKE-PRELOAD_ICE.description": "Load 2 Ice Bullets. Exhaust.",
   "KUGUDAOKE-PRELOAD_PIERCING.title": "Prepare Piercing",
-  "KUGUDAOKE-PRELOAD_PIERCING.description": "Load 2 Piercing Bullets. Exhaust."
+  "KUGUDAOKE-PRELOAD_PIERCING.description": "Load 2 Piercing Bullets. Exhaust.",
+  "KUGUDAOKE-KUGU_DAO_KE_STRIKE.title": "Strike",
+  "KUGUDAOKE-KUGU_DAO_KE_STRIKE.description": "Deal {Damage} damage.",
+  "KUGUDAOKE-KUGU_DAO_KE_DEFEND.title": "Defend",
+  "KUGUDAOKE-KUGU_DAO_KE_DEFEND.description": "Gain {Block} Block."
 }
