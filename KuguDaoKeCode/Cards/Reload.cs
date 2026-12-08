@@ -20,8 +20,8 @@ public sealed class Reload() : KuguDaoKeCard(1, CardType.Skill, CardRarity.Basic
         for (int i = 0; i < amount; i++)
         {
             var ejected = magazine.Load(AmmoType.Metal);
-            if (ejected == AmmoType.Metal)
-                await CreatureCmd.GainBlock(Owner.Creature, 3m, ValueProp.Unpowered, cardPlay);
+            if (ejected is { } oldAmmo)
+                await AmmoEffects.ApplyEjection(choiceContext, this, cardPlay, oldAmmo);
         }
 
         await CardPileCmd.Add(this, PileType.Hand, CardPilePosition.Bottom, this);
