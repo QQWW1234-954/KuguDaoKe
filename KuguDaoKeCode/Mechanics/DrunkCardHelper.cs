@@ -17,6 +17,6 @@ public static class DrunkCardHelper
     public static async Task AddToPile(PlayerChoiceContext context, CardModel source, PileType pile)
     {
         var card = source.CombatState!.CreateCard<Drunk>(source.Owner);
-        await CardPileCmd.AddGeneratedCardToCombat(card, pile, source.Owner, true);
+        await CardPileCmd.Add(card, pile, CardPilePosition.Bottom, source);
     }
 }

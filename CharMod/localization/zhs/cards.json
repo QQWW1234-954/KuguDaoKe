@@ -62,7 +62,7 @@
   "KUGUDAOKE-PICKPOCKET.title": "扒窃",
   "KUGUDAOKE-PICKPOCKET.description": "造成 {Damage} 点伤害并移除目标 {Buffs} 层增益。命中要害：获得等同于移除增益数量的活力与灵巧。",
   "KUGUDAOKE-VULTURE_SCAVENGE.title": "秃鹫食腐",
-  "KUGUDAOKE-VULTURE_SCAVENGE.description": "造成 {Damage} 点伤害。命中要害：消耗手牌中所有醉酒与微醺，下回合开始时获得等量能量。",
+  "KUGUDAOKE-VULTURE_SCAVENGE.description": "造成 {Damage} 点伤害。命中要害：消耗手牌中所有醉酒，下回合开始时获得等量能量。",
   "KUGUDAOKE-MIST_THOUGHTS.title": "迷思",
   "KUGUDAOKE-MIST_THOUGHTS.description": "将 1 张醉酒加入手牌，抽 {Draw} 张牌。",
   "KUGUDAOKE-INTOXICATION.title": "酩酊",
