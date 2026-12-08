@@ -7,7 +7,6 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.ValueProps;
-using KuguDaoKe.KuguDaoKeCode.Mechanics;
 
 namespace KuguDaoKe.KuguDaoKeCode.Cards;
 
@@ -31,8 +30,6 @@ public sealed class SmokeCloud() : KuguDaoKeCard(2, CardType.Attack, CardRarity.
         await PowerCmd.Apply<VulnerablePower>(choiceContext, cardPlay.Target,
             DynamicVars["Vulnerable"].BaseValue, Owner.Creature, this);
 
-        // Critical hit consumes one Vulnerable stack; the card's main effect remains reliable.
-        await CriticalHitResolver.TryTrigger(choiceContext, cardPlay.Target);
     }
 
     protected override void OnUpgrade()
