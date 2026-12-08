@@ -1,2 +1,8 @@
 {
-}
+  "KUGUDAOKE-FOCUSED_FIRE.title": "Focused Fire",
+  "KUGUDAOKE-FOCUSED_FIRE.description": "Deal {Damage} damage and apply {Vulnerable} Vulnerable.",
+  "KUGUDAOKE-RELOAD.title": "Reload",
+  "KUGUDAOKE-RELOAD.description": "Load {Ammo} Metal Bullet. Return this card to your hand.",
+  "KUGUDAOKE-COWBOY_REVOLVER.title": "Cowboy Revolver",
+  "KUGUDAOKE-COWBOY_REVOLVER.description": "Gain 6 magazine slots. At the start of combat, load 1 Metal Bullet."
+}\n
