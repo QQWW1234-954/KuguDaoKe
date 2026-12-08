@@ -88,6 +88,7 @@ public partial class AmmoMagazineHud : Control
         }
 
         _row.CustomMinimumSize = new Vector2(capacity * 27f + Math.Max(0, capacity - 1) * 4f, 27f);
+        _row.Size = _row.CustomMinimumSize;
         CustomMinimumSize = _row.CustomMinimumSize;
         Size = CustomMinimumSize;
     }
