@@ -9,7 +9,7 @@ namespace KuguDaoKe.KuguDaoKeCode.Cards;
 public abstract class ReserveAmmoCard(AmmoType ammo)
     : KuguDaoKeCard(1, CardType.Skill, CardRarity.Common, TargetType.Self)
 {
-    protected override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
