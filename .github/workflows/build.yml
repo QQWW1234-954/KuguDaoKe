@@ -36,13 +36,20 @@ jobs:
       - name: Build mod assembly
         run: dotnet build CharMod.csproj --configuration Release --no-restore
 
+      - name: Prepare Godot solution
+        run: |
+          dotnet new sln --name KuguDaoKe
+          dotnet sln KuguDaoKe.sln add CharMod.csproj
+
       - name: Prepare mod package
         shell: bash
         run: |
           mkdir -p dist/KuguDaoKe
           cp .godot/mono/temp/bin/Release/KuguDaoKe.dll dist/KuguDaoKe/
-          cp CharMod.json dist/KuguDaoKe/
+          cp mod_manifest.json dist/KuguDaoKe/
           Godot_v4.5.1-stable_mono_linux.x86_64 --headless --path . --export-pack "Windows Desktop" dist/KuguDaoKe/KuguDaoKe.pck
+          test -s dist/KuguDaoKe/KuguDaoKe.dll
+          test -s dist/KuguDaoKe/mod_manifest.json
           test -s dist/KuguDaoKe/KuguDaoKe.pck
 
       - name: Upload build artifact
