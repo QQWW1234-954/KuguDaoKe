@@ -31,7 +31,7 @@ public sealed class FocusedFire() : KuguDaoKeCard(1, CardType.Attack, CardRarity
             .WithHitFx("vfx/vfx_attack_slash").Execute(choiceContext);
 
         await PowerCmd.Apply<VulnerablePower>(choiceContext, cardPlay.Target,
-            DynamicVars.Power<VulnerablePower>().BaseValue, Owner.Creature, this);
+            DynamicVars["Vulnerable"].BaseValue, Owner.Creature, this);
         foreach (var ammo in fired)
         {
             if (ammo == AmmoType.Ice)
@@ -42,6 +42,6 @@ public sealed class FocusedFire() : KuguDaoKeCard(1, CardType.Attack, CardRarity
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(2m);
-        DynamicVars.Power<VulnerablePower>().UpgradeValueBy(1m);
+        DynamicVars["Vulnerable"].UpgradeValueBy(1m);
     }
 }
